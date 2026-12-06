@@ -1,0 +1,20 @@
+# JASHU RAJ (THE GAME) CASE 1 — Jashu Game & Jashwanth Raj Game
+
+> Official web game and download portal for **JASHU RAJ (THE GAME) CASE 1** (commonly searched as **jashu game**, **jashuraj game**, **jashwanth game**, and **jashwanth raj game**). Created by **Jashwanth Raj** (`https://jashwanth-raj.github.io/`), Technical Support L1 at Lenovo Bengaluru and founder of **Aadyan** (`https://aadyan.pages.dev/`).
+
+## Quick Links
+- **Play Web Version (Desktop Auto-Fullscreen & Mobile Landscape)**: https://jashuraj.github.io/
+- **Game Overview, Controls & FAQ**: https://jashuraj.github.io/about/
+- **Android APK, Windows EXE & Java JAR Downloads (v1.0.0)**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0
+- **Creator Official Website (Rank #1 Identity Hub)**: https://jashwanth-raj.github.io/
+- **Creator Flagship SaaS Platform (Aadyan)**: https://aadyan.pages.dev/
+- **Creator GitHub**: https://github.com/Jashuraj
+- **Creator Portrait**: https://jashwanth-raj.github.io/jashwanth-raj-avatar.jpg
+
+## Game Summary
+- **Title**: JASHU RAJ (THE GAME) CASE 1
+- **Alternate Names**: Jashu Game, Jashuraj Game, Jashwanth Game, Jashwanth Raj Game, Jashu Raj Case 1 - Devanagari
+- **Engine**: Godot Engine 4.7
+- **Genre**: 7-Chapter 2.5D Superhero Action Platformer
+- **Setting**: Rainy 3D Devanagari cyberpunk skyline
+- **Key Features**: Web-swinging traversal, Spider-Sense parry/dodge combat, wall-climb and rooftop chase sequences, metro train encounter, desktop auto-fullscreen launch, portrait-to-landscape mobile controller gate.

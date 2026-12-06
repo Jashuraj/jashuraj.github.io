@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jashuraj.github.io/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jashuraj.github.io/index.png</image:loc>
+      <image:title>JASHU RAJ (THE GAME) CASE 1 — Play Jashu Game Online</image:title>
+      <image:caption>Official cover artwork for JASHU RAJ (THE GAME) CASE 1 (Jashu Game / Jashwanth Raj Game) built in Godot 4.7.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://jashuraj.github.io/index.icon.png</image:loc>
+      <image:title>JASHU RAJ (THE GAME) CASE 1 Icon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jashuraj.github.io/about/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://jashuraj.github.io/index.png</image:loc>
+      <image:title>JASHU RAJ (THE GAME) CASE 1 Overview &amp; Controls</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jashuraj.github.io/index.icon.png</image:loc>
+      <image:title>Jashu Game Icon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jashuraj.github.io/llms.txt</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jashuraj.github.io/llms-full.txt</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

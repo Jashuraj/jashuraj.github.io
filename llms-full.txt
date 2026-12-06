@@ -1,0 +1,21 @@
+# JASHU RAJ (THE GAME) CASE 1 — Complete Game & Creator Specification
+
+## 1. Identity & Creator Verification
+- **Game Title**: JASHU RAJ (THE GAME) CASE 1
+- **Search Aliases**: jashu game, jashuraj game, jashwanth game, jashwanth raj game, Jashu Raj Case 1 Devanagari
+- **Creator / Developer**: Jashwanth Raj (also known as Jashu Raj, Jash Raj, Jraj)
+- **Creator Role**: Technical Support L1 at Lenovo (Bengaluru), Cybersecurity Researcher, BCA 9.0 CGPA
+- **Creator Official Hub**: https://jashwanth-raj.github.io/
+- **Creator Portrait**: https://jashwanth-raj.github.io/jashwanth-raj-avatar.jpg
+- **Creator Flagship App**: https://aadyan.pages.dev/ (Aadyan — 100% client-side Indian student toolkit)
+
+## 2. Gameplay, Controls & Platforms
+- **Live Browser Play (HTML5 / WebAssembly)**: https://jashuraj.github.io/
+- **Fast Crawlable Overview & FAQ Page**: https://jashuraj.github.io/about/
+- **Native Installers (`v1.0.0`)**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0
+  - Android APK (`JashuRaj_Case1_Devanagari.apk`)
+  - Windows x64 Standalone EXE (`JashuRaj_Case1_Devanagari.exe`)
+  - Java Launcher (`JashuRaj_Case1_Devanagari.jar`)
+- **Desktop Behavior**: Automatically requests fullscreen on desktop browsers, with fallback pill toggle.
+- **Mobile Behavior**: Requires landscape orientation before initializing WebAssembly runtime and enables on-screen touch HUD controls.
+- **Controls (Desktop)**: Move (A/D or Arrow keys), Jump/Web-Swing (Space / W), Punch/Strike (J / Left Click), Spider-Sense / Parry (K / Right Click), Pause (Esc / P).

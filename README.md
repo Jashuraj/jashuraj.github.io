@@ -1,33 +1,18 @@
-# JASHU RAJ CASE 1 - Devanagari
+# JASHU RAJ (THE GAME) CASE 1
 
-Play **JASHU RAJ CASE 1 - Devanagari** directly in your phone or desktop browser, or download the Android APK and Windows EXE builds.
+> **Play Online**: https://jashuraj.github.io/  
+> **Game Overview & Controls**: https://jashuraj.github.io/about/  
+> **Download Android APK / Windows EXE / Java JAR (v1.0.0)**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0  
+> **Creator**: [Jashwanth Raj (Jashu Raj)](https://jashwanth-raj.github.io/) · [Aadyan Platform](https://aadyan.pages.dev/)
 
-## Play Online (Phone and Desktop)
+**JASHU RAJ (THE GAME) CASE 1** (also searched as **jashu game**, **jashuraj game**, **jashwanth game**, and **jashwanth raj game**) is a 7-chapter 2.5D superhero action platformer built in Godot 4.7 across a rainy Devanagari skyline.
 
-**[Play Now at jashuraj.github.io](https://jashuraj.github.io/)**
+## Features
+- **Web Play (`https://jashuraj.github.io/`)**: Desktop auto-fullscreen and mobile landscape controller gate.
+- **Native Releases (`v1.0.0`)**: Signed Android APK, standalone Windows `.exe`, and cross-platform `.jar` launcher.
+- **Spider-Sense Combat & Web-Swinging**: Multi-chapter campaign with rooftops, metro encounter, and adaptive HUD.
 
-Live URL: https://jashuraj.github.io/
-
-- Desktop controls: Keyboard and customizable Spider Cursor
-- Phone controls: Automatic on-screen touch buttons in browser and APK
-
-## Download Standalone Builds (v1.0.0)
-
-| Platform | File | Download |
-| --- | --- | --- |
-| Android (APK) | `JashuRaj_Case1_Devanagari.apk` | [Download Android APK](https://github.com/Jashuraj/jashuraj.github.io/releases/download/v1.0.0/JashuRaj_Case1_Devanagari.apk) |
-| Windows (EXE) | `JashuRaj_Case1_Devanagari.exe` | [Download Windows EXE](https://github.com/Jashuraj/jashuraj.github.io/releases/download/v1.0.0/JashuRaj_Case1_Devanagari.exe) |
-| Java Launcher (JAR) | `JashuRaj_Case1_Devanagari.jar` | [Download Java JAR](https://github.com/Jashuraj/jashuraj.github.io/releases/download/v1.0.0/JashuRaj_Case1_Devanagari.jar) |
-| Offline Web Bundle (ZIP) | `main_version_1.zip` | [Download Web ZIP](https://github.com/Jashuraj/jashuraj.github.io/releases/download/v1.0.0/main_version_1.zip) |
-
-All release files: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0
-
-## Creator Links
-
-- Portfolio: https://jashwanth-raj.github.io/
-- GitHub: https://github.com/Jashuraj
-- LinkedIn: https://www.linkedin.com/in/iamjashwanthraj/
-
-## Notice
-
-Fictional non-commercial fan-made portfolio project created by Jashwanth Raj (`Jashu Boredom`). Not affiliated with or endorsed by any comic book publisher, film studio, or trademark owner.
+## Creator Ecosystem
+1. **Official Portfolio**: https://jashwanth-raj.github.io/
+2. **Aadyan Student Toolkit**: https://aadyan.pages.dev/
+3. **JASHU RAJ (THE GAME) CASE 1**: https://jashuraj.github.io/
