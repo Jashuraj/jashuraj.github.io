@@ -161,6 +161,100 @@ body {
 .btn-copy:hover {
 	background: #0284c7;
 }
+
+#fs-pill {
+	position: fixed;
+	top: 8px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 600;
+	display: none;
+	padding: 6px 14px;
+	background: rgba(6, 14, 34, 0.88);
+	border: 1px solid rgba(56, 189, 248, 0.72);
+	color: #7dd3fc;
+	font-family: Consolas, 'Segoe UI', sans-serif;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	cursor: pointer;
+	user-select: none;
+}
+
+#fs-pill:hover {
+	background: #0e7490;
+	color: #ffffff;
+}
+
+#rotate-lock {
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+	display: none;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+	padding: 24px;
+	text-align: center;
+	background: radial-gradient(circle at 50% 35%, #0b1b3a 0%, #020617 80%);
+	color: #f8fafc;
+}
+
+.rotate-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 14px;
+	max-width: 380px;
+	width: 90%;
+	padding: 26px 22px;
+	background: rgba(6, 14, 34, 0.94);
+	border: 1px solid rgba(56, 189, 248, 0.52);
+	border-top: 3px solid #ef4444;
+	box-shadow: 0 20px 55px rgba(0, 0, 0, 0.75);
+}
+
+.rotate-phone {
+	width: 54px;
+	height: 82px;
+	border: 3px solid #38bdf8;
+	border-radius: 10px;
+	position: relative;
+	box-shadow: 0 0 18px rgba(56, 189, 248, 0.35);
+	animation: rotateHint 2.1s ease-in-out infinite;
+}
+
+.rotate-phone::after {
+	content: '';
+	position: absolute;
+	bottom: 6px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 14px;
+	height: 3px;
+	background: #ef4444;
+	border-radius: 2px;
+}
+
+@keyframes rotateHint {
+	0%, 20% { transform: rotate(0deg); }
+	55%, 85% { transform: rotate(-90deg); }
+	100% { transform: rotate(-90deg); }
+}
+
+.rotate-title {
+	font-size: 18px;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	color: #f8fafc;
+}
+
+.rotate-sub {
+	font-size: 13px;
+	line-height: 1.5;
+	color: #93c5fd;
+}
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
@@ -189,9 +283,20 @@ body {
 			</div>
 		</div>
 
+		<button id="fs-pill" type="button">CLICK TO ENTER FULLSCREEN</button>
+
+		<div id="rotate-lock" role="dialog" aria-modal="true" aria-label="Rotate device to landscape">
+			<div class="rotate-card">
+				<div class="rotate-phone"></div>
+				<div class="rotate-title">SWITCH TO LANDSCAPE</div>
+				<div class="rotate-sub" id="rotate-msg">Rotate your phone sideways to play JASHU RAJ CASE 1 - Devanagari in landscape mode.</div>
+				<button class="btn-copy" id="btn-lock-landscape" type="button">SWITCH TO LANDSCAPE FULLSCREEN</button>
+			</div>
+		</div>
+
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":15980892,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":15981340,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 GODOT_CONFIG.ensureCrossOriginIsolationHeaders = Boolean(GODOT_THREADS_ENABLED);
 const engine = new Engine(GODOT_CONFIG);
@@ -203,9 +308,137 @@ const engine = new Engine(GODOT_CONFIG);
 	const loaderSub = document.getElementById('loader-sub');
 	const fileHelpActions = document.getElementById('file-help-actions');
 	const copyCmdBtn = document.getElementById('copy-cmd-btn');
+	const rotateLock = document.getElementById('rotate-lock');
+	const rotateMsg = document.getElementById('rotate-msg');
+	const lockLandscapeBtn = document.getElementById('btn-lock-landscape');
+	const fsPill = document.getElementById('fs-pill');
 
 	let initializing = true;
+	let bootStarted = false;
+	let gameReady = false;
 	let statusMode = '';
+	let userExitedFullscreen = false;
+	let wasFullscreen = false;
+
+	function isMobileDevice() {
+		const ua = navigator.userAgent || '';
+		if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini|Mobile/i.test(ua)) {
+			return true;
+		}
+		const coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+		const minDim = Math.min(window.innerWidth || 9999, window.innerHeight || 9999);
+		return Boolean(coarse && minDim <= 1024);
+	}
+
+	function isPortraitNow() {
+		return (window.innerHeight || 0) > (window.innerWidth || 0);
+	}
+
+	function inFullscreenNow() {
+		return Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+	}
+
+	function requestTargetFullscreen() {
+		if (inFullscreenNow()) {
+			return Promise.resolve();
+		}
+		const target = document.documentElement || document.getElementById('canvas');
+		if (!target) {
+			return Promise.resolve();
+		}
+		const fn = target.requestFullscreen || target.webkitRequestFullscreen || target.msRequestFullscreen;
+		if (typeof fn !== 'function') {
+			return Promise.resolve();
+		}
+		try {
+			const res = fn.call(target);
+			if (res && typeof res.catch === 'function') {
+				return res.catch(function () {});
+			}
+		} catch (_) {}
+		return Promise.resolve();
+	}
+
+	function exitTargetFullscreen() {
+		if (!inFullscreenNow()) {
+			return;
+		}
+		const fn = document.exitFullscreen || document.webkitExitFullscreen || document.msExitFullscreen;
+		if (typeof fn === 'function') {
+			try {
+				const res = fn.call(document);
+				if (res && typeof res.catch === 'function') {
+					res.catch(function () {});
+				}
+			} catch (_) {}
+		}
+	}
+
+	window.__jashu_set_fullscreen = function (wantFs) {
+		if (wantFs) {
+			userExitedFullscreen = false;
+			requestTargetFullscreen();
+		} else {
+			userExitedFullscreen = true;
+			exitTargetFullscreen();
+		}
+	};
+
+	function syncFullscreenPill() {
+		if (!fsPill) {
+			return;
+		}
+		const isFs = inFullscreenNow();
+		if (wasFullscreen && !isFs) {
+			userExitedFullscreen = true;
+		}
+		wasFullscreen = isFs;
+		const showPill = !isMobileDevice() && !window.__jashu_portrait_locked && !isFs && (gameReady || !bootStarted);
+		fsPill.style.display = showPill ? 'block' : 'none';
+	}
+
+	function tryAutoDesktopFullscreen() {
+		if (isMobileDevice() || userExitedFullscreen || inFullscreenNow()) {
+			return;
+		}
+		requestTargetFullscreen().then(syncFullscreenPill);
+	}
+
+	if (fsPill) {
+		fsPill.addEventListener('click', function () {
+			userExitedFullscreen = false;
+			requestTargetFullscreen().then(syncFullscreenPill);
+		});
+	}
+
+	document.addEventListener('fullscreenchange', syncFullscreenPill);
+	document.addEventListener('webkitfullscreenchange', syncFullscreenPill);
+
+	// Browsers allow fullscreen reliably on the very first user click or key press.
+	document.addEventListener('pointerdown', function () {
+		if (!isMobileDevice() && !userExitedFullscreen && !inFullscreenNow()) {
+			tryAutoDesktopFullscreen();
+		}
+	}, true);
+
+	document.addEventListener('keydown', function (ev) {
+		if (!isMobileDevice() && !userExitedFullscreen && !inFullscreenNow()) {
+			if (ev.key !== 'Escape' && ev.key !== 'F11') {
+				tryAutoDesktopFullscreen();
+			}
+		}
+	}, true);
+
+	if (lockLandscapeBtn) {
+		lockLandscapeBtn.addEventListener('click', function () {
+			requestTargetFullscreen().then(function () {
+				if (screen.orientation && typeof screen.orientation.lock === 'function') {
+					screen.orientation.lock('landscape').catch(function () {});
+				}
+				evaluateOrientationGate();
+			});
+		});
+	}
 
 	function setStatusMode(mode) {
 		if (statusMode === mode || !initializing) {
@@ -247,57 +480,91 @@ const engine = new Engine(GODOT_CONFIG);
 		initializing = false;
 	}
 
-	if (window.location.protocol === 'file:') {
-		loaderSub.textContent = 'DIRECT FILE:// OPEN BLOCKED BY BROWSER SECURITY';
-		setStatusNotice(
-			'Modern browsers block WebAssembly fetch requests on local file:// URLs.\n\n'
-			+ 'To play offline right now:\n'
-			+ '1. Open this play/web folder and double-click PLAY_WEB.bat (Windows) or run PLAY_WEB.sh.\n'
-			+ '2. Or double-click play/windows/JashuRaj_Case1_Devanagari.exe or play/java/JashuRaj_Case1_Devanagari.jar.\n'
-			+ '3. Or host this folder via HTTP/HTTPS (itch.io, GitHub Pages, or localhost).'
-		);
-		fileHelpActions.style.display = 'flex';
-		copyCmdBtn.addEventListener('click', function () {
-			const cmd = 'python -m http.server 8080';
-			if (navigator.clipboard && navigator.clipboard.writeText) {
-				navigator.clipboard.writeText(cmd);
-				copyCmdBtn.textContent = 'COPIED: python -m http.server 8080';
-			}
-		});
-		setStatusMode('notice');
-		return;
-	}
-
-	const rawMissing = Engine.getMissingFeatures({
-		threads: GODOT_THREADS_ENABLED,
-	});
-	// Allow local http:// LAN IP testing (e.g. mobile on WiFi) when single-thread Web is enabled.
-	const missing = rawMissing.filter(function (item) {
-		return !(window.location.protocol === 'http:' && !GODOT_THREADS_ENABLED && item.indexOf('Secure Context') === 0);
-	});
-
-	if (missing.length !== 0) {
-		const missingMsg = 'Error\nThe following features required to run this game on the Web are missing:\n';
-		displayFailureNotice(missingMsg + missing.join('\n'));
-	} else {
-		setStatusMode('progress');
-		loaderSub.textContent = 'LOADING WEBASSEMBLY & GAME ASSETS...';
-		engine.startGame({
-			'onProgress': function (current, total) {
-				if (current > 0 && total > 0) {
-					statusProgress.value = current;
-					statusProgress.max = total;
-					const pct = Math.min(100, Math.round((current * 100) / total));
-					loaderSub.textContent = 'LOADING GAME DATA... ' + pct + '%';
-				} else {
-					statusProgress.removeAttribute('value');
-					statusProgress.removeAttribute('max');
+	function startGodotNow() {
+		if (bootStarted) {
+			return;
+		}
+		bootStarted = true;
+		if (window.location.protocol === 'file:') {
+			loaderSub.textContent = 'DIRECT FILE:// OPEN BLOCKED BY BROWSER SECURITY';
+			setStatusNotice(
+				'Modern browsers block WebAssembly fetch requests on local file:// URLs.\n\n'
+				+ 'To play offline right now:\n'
+				+ '1. Open this play/web folder and double-click PLAY_WEB.bat (Windows) or run PLAY_WEB.sh.\n'
+				+ '2. Or double-click play/windows/JashuRaj_Case1_Devanagari.exe or play/java/JashuRaj_Case1_Devanagari.jar.\n'
+				+ '3. Or host this folder via HTTP/HTTPS (itch.io, GitHub Pages, or localhost).'
+			);
+			fileHelpActions.style.display = 'flex';
+			copyCmdBtn.addEventListener('click', function () {
+				const cmd = 'python -m http.server 8080';
+				if (navigator.clipboard && navigator.clipboard.writeText) {
+					navigator.clipboard.writeText(cmd);
+					copyCmdBtn.textContent = 'COPIED: python -m http.server 8080';
 				}
-			},
-		}).then(() => {
-			setStatusMode('hidden');
-		}, displayFailureNotice);
+			});
+			setStatusMode('notice');
+			return;
+		}
+
+		const rawMissing = Engine.getMissingFeatures({
+			threads: GODOT_THREADS_ENABLED,
+		});
+		// Allow local http:// LAN IP testing (e.g. mobile on WiFi) when single-thread Web is enabled.
+		const missing = rawMissing.filter(function (item) {
+			return !(window.location.protocol === 'http:' && !GODOT_THREADS_ENABLED && item.indexOf('Secure Context') === 0);
+		});
+
+		if (missing.length !== 0) {
+			const missingMsg = 'Error\nThe following features required to run this game on the Web are missing:\n';
+			displayFailureNotice(missingMsg + missing.join('\n'));
+		} else {
+			setStatusMode('progress');
+			loaderSub.textContent = 'LOADING WEBASSEMBLY & GAME ASSETS...';
+			engine.startGame({
+				'onProgress': function (current, total) {
+					if (current > 0 && total > 0) {
+						statusProgress.value = current;
+						statusProgress.max = total;
+						const pct = Math.min(100, Math.round((current * 100) / total));
+						loaderSub.textContent = 'LOADING GAME DATA... ' + pct + '%';
+					} else {
+						statusProgress.removeAttribute('value');
+						statusProgress.removeAttribute('max');
+					}
+				},
+			}).then(() => {
+				setStatusMode('hidden');
+				gameReady = true;
+				syncFullscreenPill();
+			}, displayFailureNotice);
+		}
 	}
+
+	function evaluateOrientationGate() {
+		const locked = isMobileDevice() && isPortraitNow();
+		window.__jashu_portrait_locked = locked;
+		if (rotateLock) {
+			rotateLock.style.display = locked ? 'flex' : 'none';
+			if (locked && rotateMsg) {
+				rotateMsg.textContent = bootStarted
+					? 'Game paused. Switch your phone back to landscape to keep playing.'
+					: 'Rotate your phone sideways to landscape mode to launch JASHU RAJ CASE 1 - Devanagari.';
+			}
+		}
+		syncFullscreenPill();
+		if (!locked && !bootStarted) {
+			startGodotNow();
+		}
+	}
+
+	window.addEventListener('resize', evaluateOrientationGate);
+	window.addEventListener('orientationchange', function () {
+		setTimeout(evaluateOrientationGate, 120);
+	});
+	if (!isMobileDevice()) {
+		tryAutoDesktopFullscreen();
+	}
+	evaluateOrientationGate();
 }());
 		</script>
 	</body>
