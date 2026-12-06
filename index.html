@@ -541,7 +541,8 @@ const engine = new Engine(GODOT_CONFIG);
 	}
 
 	function evaluateOrientationGate() {
-		const locked = isMobileDevice() && isPortraitNow();
+		const isPhonePortrait = isPortraitNow() && (window.innerWidth || 0) <= 520;
+		const locked = isPortraitNow() && (isMobileDevice() || isPhonePortrait);
 		window.__jashu_portrait_locked = locked;
 		if (rotateLock) {
 			rotateLock.style.display = locked ? 'flex' : 'none';
