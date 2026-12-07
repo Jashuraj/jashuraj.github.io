@@ -175,14 +175,22 @@ body {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	gap: 8px;
-	width: min(640px, 90vw);
-	padding: 14px 22px;
+	gap: 6px;
+	width: min(440px, 88vw);
+	padding: 11px 18px;
 	background: rgba(3, 8, 22, 0.84);
 	backdrop-filter: blur(8px);
 	border: 1px solid rgba(56, 189, 248, 0.45);
 	border-radius: 10px;
 	box-shadow: 0 18px 46px rgba(0, 0, 0, 0.78);
+}
+
+@media (min-width: 780px) {
+	#loader-card {
+		align-self: flex-end;
+		width: 416px;
+		margin-right: 10px;
+	}
 }
 
 #loader-title {
@@ -462,7 +470,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":18503792,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":19274272,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 GODOT_CONFIG.ensureCrossOriginIsolationHeaders = Boolean(GODOT_THREADS_ENABLED);
 const engine = new Engine(GODOT_CONFIG);
