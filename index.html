@@ -176,12 +176,13 @@ body {
 	flex-direction: column;
 	align-items: center;
 	gap: 8px;
-	width: min(680px, 92vw);
-	padding: 14px 20px;
-	background: rgba(4, 9, 24, 0.88);
-	border: 1px solid rgba(56, 189, 248, 0.55);
+	width: min(640px, 90vw);
+	padding: 14px 22px;
+	background: rgba(3, 8, 22, 0.84);
+	backdrop-filter: blur(8px);
+	border: 1px solid rgba(56, 189, 248, 0.45);
 	border-radius: 10px;
-	box-shadow: 0 18px 46px rgba(0, 0, 0, 0.72);
+	box-shadow: 0 18px 46px rgba(0, 0, 0, 0.78);
 }
 
 #loader-title {
@@ -201,31 +202,38 @@ body {
 
 #loader-joke {
 	font-size: 12px;
-	font-style: italic;
-	color: #fde047;
+	color: #e2e8f0;
 	text-align: center;
 }
 
 #status-progress {
+	--progress-bar-radius: 999px;
 	width: 100%;
 	height: 10px;
 	appearance: none;
 	-webkit-appearance: none;
-	border: 1px solid rgba(56, 189, 248, 0.4);
-	background: rgba(15, 23, 42, 0.95);
+	border: 0 solid;
+	border-radius: var(--progress-bar-radius);
+	overflow: clip;
+	background: rgba(15, 23, 42, 0.96);
+	box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.45);
 	display: none;
 }
 
 #status-progress::-webkit-progress-bar {
-	background: rgba(15, 23, 42, 0.95);
+	background: transparent;
 }
 
 #status-progress::-webkit-progress-value {
 	background: linear-gradient(90deg, #ef4444, #38bdf8);
+	border-radius: var(--progress-bar-radius);
+	transition: inline-size 0.25s;
 }
 
 #status-progress::-moz-progress-bar {
 	background: linear-gradient(90deg, #ef4444, #38bdf8);
+	border-radius: var(--progress-bar-radius);
+	transition: inline-size 0.25s;
 }
 
 #status-notice {
@@ -421,12 +429,12 @@ body {
 		</noscript>
 
 		<div id="status">
-			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="JASHU RAJ comic loading wallpaper">
+			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="Jashu Raj watching over rainy Devanagiri skyline and metro viaduct">
 			<div id="loader-card">
 				<h1 id="loader-title" style="margin:0">JASHU RAJ CASE 1 - Devanagari</h1>
-				<div id="loader-sub">INITIALIZING ENGINE...</div>
-				<div id="loader-joke">"Replacing Godot robot with questionable web fluid..."</div>
-				<progress id="status-progress" max="100" value="0"></progress>
+				<div id="loader-sub" role="status" aria-live="polite">CONNECTING TO DEVANAGARI GRID...</div>
+				<div id="loader-joke">Case File 01: Aavartan Dynamics sub-grid anomalies detected across Sector 4.</div>
+				<progress id="status-progress" aria-labelledby="loader-sub" max="100" value="0"></progress>
 				<div id="status-notice"></div>
 				<div id="file-help-actions">
 					<div class="cmd-box" id="srv-cmd">PLAY_WEB.bat   (or:  python -m http.server 8080)</div>
@@ -454,7 +462,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":17200272,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":18503792,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 GODOT_CONFIG.ensureCrossOriginIsolationHeaders = Boolean(GODOT_THREADS_ENABLED);
 const engine = new Engine(GODOT_CONFIG);
@@ -683,11 +691,11 @@ const engine = new Engine(GODOT_CONFIG);
 			const missingMsg = 'Error\nThe following features required to run this game on the Web are missing:\n';
 			displayFailureNotice(missingMsg + missing.join('\n'));
 		} else {
-			const JOKES = [
-				'"Evicted the blue Godot robot. Kept the cape budget for grey sweatpants."',
-				'"Yes, swinging through literal clouds is canon. Do not ask Newton."',
-				'"Pro tip: If 99% whispers to you, blink twice and blame shaders."',
-				'"Warning: Drones hate auto-aim. Citizens love DRAMATIC exits."',
+			const DISPATCHES = [
+				'Case File 01: Tracing anomalous power blackouts back to Aavartan Research Lab.',
+				'Metro Transit Alert: Midnight express routed toward elevated Sector 4 viaduct.',
+				'Encrypted Dossier: Recover Dr. Ramesh Kumar and Project Silkline prototypes.',
+				'Perimeter Scan: Security drones and Aavartan enforcers active across rooftops.',
 			];
 			let jokeIdx = 0;
 			let smoothPct = 66;
@@ -701,11 +709,11 @@ const engine = new Engine(GODOT_CONFIG);
 					if (smoothPct < 99) {
 						smoothPct += smoothPct < 88 ? 2 : 1;
 						statusProgress.value = smoothPct;
-						loaderSub.textContent = 'WAKING UP SHADERS & HERO POSE... ' + smoothPct + '%';
+						loaderSub.textContent = 'PREPARING DEVANAGARI SKYLINE... ' + smoothPct + '%';
 					}
 					if (loaderJoke && smoothPct % 8 === 0) {
-						jokeIdx = (jokeIdx + 1) % JOKES.length;
-						loaderJoke.textContent = JOKES[jokeIdx];
+						jokeIdx = (jokeIdx + 1) % DISPATCHES.length;
+						loaderJoke.textContent = DISPATCHES[jokeIdx];
 					}
 				}, 220);
 			};
@@ -713,7 +721,7 @@ const engine = new Engine(GODOT_CONFIG);
 			setStatusMode('progress');
 			loaderSub.textContent = 'FETCHING DEVANAGARI ASSETS... 0%';
 			if (loaderJoke) {
-				loaderJoke.textContent = JOKES[0];
+				loaderJoke.textContent = DISPATCHES[0];
 			}
 			// Yield one paint frame before starting synchronous WASM engine initialization so Chrome stays responsive.
 			requestAnimationFrame(function () {
