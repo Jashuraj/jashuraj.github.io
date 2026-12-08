@@ -12,10 +12,12 @@
 ## 2. Gameplay, Controls & Platforms
 - **Live Browser Play (HTML5 / WebAssembly)**: https://jashuraj.github.io/
 - **Fast Crawlable Overview & FAQ Page**: https://jashuraj.github.io/about/
+- **Genre**: 2.5D Superhero Action Platformer (Case 1 7 Chapters + Chapter 2 Project Nightfall 12 Levels)
 - **Native Installers (`v1.0.0`)**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0
   - Android APK (`JashuRaj_Case1_Devanagari.apk`)
   - Windows x64 Standalone EXE (`JashuRaj_Case1_Devanagari.exe`)
   - Java Launcher (`JashuRaj_Case1_Devanagari.jar`)
+  - Offline Web Bundle (`main_version_1.zip`)
 - **Desktop Behavior**: Automatically requests fullscreen on desktop browsers, with fallback pill toggle.
 - **Mobile Behavior**: Requires landscape orientation before initializing WebAssembly runtime and enables on-screen touch HUD controls.
 - **Controls (Desktop)**: Move (A/D or Arrow keys), Jump/Web-Swing (Space / W), Punch/Strike (J / Left Click), Spider-Sense / Parry (K / Right Click), Pause (Esc / P).
