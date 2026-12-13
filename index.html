@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
-		<title>JASHU RAJ (THE GAME) CASE 1 | Jashu Game &amp; Jashwanth Raj Game — Play Online</title>
+		<title>JASHU RAJ — THE GAME | Jashu Game &amp; Jashwanth Raj Game — Play Online</title>
 		<meta name="description" content="Play JASHU RAJ (THE GAME) CASE 1 online in your browser (Jashu Game, Jashuraj Game, Jashwanth Game, Jashwanth Raj Game). 7-chapter 2.5D superhero action platformer built in Godot 4.7 by Jashwanth Raj (Jashu Raj). Also available for Android APK and Windows EXE.">
 		<meta name="keywords" content="jashu game, jashuraj game, jashwanth game, jashwanth raj game, JASHU RAJ THE GAME CASE 1, Jashu Raj Case 1 Devanagari, jashuraj.github.io, Jashwanth Raj, Jashu Raj, Jash Raj, Godot 4.7 superhero game">
 		<meta name="author" content="Jashwanth Raj">
@@ -297,10 +297,11 @@ body {
 #fs-pill {
 	position: fixed;
 	bottom: 10px;
-	right: 12px;
+	left: 50%;
+	transform: translateX(-50%);
 	z-index: 600;
 	display: none;
-	padding: 4px 10px;
+	padding: 4px 12px;
 	background: rgba(6, 14, 34, 0.72);
 	border: 1px solid rgba(56, 189, 248, 0.45);
 	color: #93c5fd;
@@ -389,6 +390,62 @@ body {
 	color: #93c5fd;
 }
 
+html[data-theme="light"] body {
+	background-color: #eef3f9;
+	color: #0f172a;
+}
+
+html[data-theme="light"] #status {
+	background: #eef3f9;
+}
+
+html[data-theme="light"] #loader-card {
+	background: rgba(248, 250, 252, 0.94);
+	border-color: rgba(2, 132, 199, 0.60);
+	box-shadow: 0 18px 42px rgba(15, 23, 42, 0.16);
+}
+
+html[data-theme="light"] #loader-title {
+	color: #0f172a;
+}
+
+html[data-theme="light"] #loader-sub {
+	color: #0369a1;
+}
+
+html[data-theme="light"] #loader-joke {
+	color: #334155;
+}
+
+html[data-theme="light"] #status-progress {
+	background: rgba(203, 213, 225, 0.95);
+}
+
+html[data-theme="light"] #fs-pill {
+	background: rgba(248, 250, 252, 0.92);
+	border-color: rgba(2, 132, 199, 0.65);
+	color: #0369a1;
+}
+
+html[data-theme="light"] #rotate-lock {
+	background: radial-gradient(circle at 50% 35%, #f1f5f9 0%, #dbe7f4 80%);
+	color: #0f172a;
+}
+
+html[data-theme="light"] .rotate-card {
+	background: rgba(255, 255, 255, 0.96);
+	border-color: rgba(2, 132, 199, 0.55);
+	box-shadow: 0 16px 40px rgba(15, 23, 42, 0.14);
+}
+
+html[data-theme="light"] .rotate-title {
+	color: #0f172a;
+}
+
+html[data-theme="light"] .rotate-sub {
+	color: #0369a1;
+}
+
 .loader-tagline {
 	margin: 0;
 	font-size: 12px;
@@ -443,7 +500,7 @@ body {
 		<div id="status">
 			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="Jashu Raj watching over rainy Devanagiri skyline and metro viaduct">
 			<div id="loader-card">
-				<h1 id="loader-title" style="margin:0">JASHU RAJ CASE 1 - Devanagari</h1>
+				<h1 id="loader-title" style="margin:0">JASHU RAJ &mdash; THE GAME</h1>
 				<div id="loader-sub" role="status" aria-live="polite">CONNECTING TO DEVANAGARI GRID...</div>
 				<div id="loader-joke">Case File 01: Aavartan Dynamics sub-grid anomalies detected across Sector 4.</div>
 				<progress id="status-progress" aria-labelledby="loader-sub" max="100" value="0"></progress>
@@ -474,7 +531,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":53927796,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":53976172,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 GODOT_CONFIG.ensureCrossOriginIsolationHeaders = Boolean(GODOT_THREADS_ENABLED);
 const engine = new Engine(GODOT_CONFIG);
@@ -552,6 +609,72 @@ const engine = new Engine(GODOT_CONFIG);
 			} catch (_) {}
 		}
 	}
+
+	window.__jashu_set_dpr_cap = function (capVal) {
+		var num = Number(capVal);
+		if (isFinite(num) && num >= 1.0 && num <= 3.0) {
+			window.__jashu_dpr_cap = num;
+			try {
+				window.dispatchEvent(new Event('resize'));
+			} catch (_) {}
+		}
+	};
+
+	window.__jashu_set_theme = function (mode, rawPref) {
+		var m = String(mode || 'DARK').toUpperCase();
+		if (m === 'SYSTEM') {
+			var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+			m = prefersLight ? 'LIGHT' : 'DARK';
+		}
+		var resolved = (m === 'LIGHT') ? 'light' : 'dark';
+		document.documentElement.setAttribute('data-theme', resolved);
+		try {
+			localStorage.setItem('jashu_ui_theme', String(rawPref || mode || 'DARK').toUpperCase());
+		} catch (_) {}
+	};
+
+	(function initThemeAndDpr() {
+		try {
+			var savedTheme = localStorage.getItem('jashu_ui_theme') || 'DARK';
+			window.__jashu_set_theme(savedTheme);
+		} catch (_) {}
+		try {
+			var nativeDprDesc = Object.getOwnPropertyDescriptor(window, 'devicePixelRatio');
+			var baseDpr = (typeof window.devicePixelRatio === 'number' && window.devicePixelRatio > 0) ? window.devicePixelRatio : 1;
+			window.__jashu_native_dpr = baseDpr;
+			window.__jashu_dpr_cap = isMobileDevice() ? 1.35 : 2.0;
+			if (!nativeDprDesc || nativeDprDesc.configurable !== false) {
+				Object.defineProperty(window, 'devicePixelRatio', {
+					configurable: true,
+					get: function () {
+						var raw = nativeDprDesc && nativeDprDesc.get ? nativeDprDesc.get.call(window) : baseDpr;
+						var cap = Number(window.__jashu_dpr_cap) || 1.5;
+						return Math.min(raw || 1, cap);
+					}
+				});
+			}
+		} catch (_) {}
+	}());
+
+	function releaseStuckWebInputs() {
+		var cvs = document.getElementById('canvas');
+		if (!cvs) {
+			return;
+		}
+		try {
+			if (typeof PointerEvent === 'function') {
+				cvs.dispatchEvent(new PointerEvent('pointercancel', { bubbles: true }));
+			}
+		} catch (_) {}
+	}
+
+	window.addEventListener('blur', releaseStuckWebInputs);
+	window.addEventListener('pagehide', releaseStuckWebInputs);
+	document.addEventListener('visibilitychange', function () {
+		if (document.hidden) {
+			releaseStuckWebInputs();
+		}
+	});
 
 	window.__jashu_set_fullscreen = function (wantFs) {
 		if (wantFs) {
