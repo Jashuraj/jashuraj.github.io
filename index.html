@@ -472,11 +472,9 @@ body {
 			</div>
 		</div>
 
-		<script src="index.js?v=20261213_1245"></script>
+		<script src="index.js"></script>
 		<script>
-const PACK_VER = '20261213_1345';
-const PACK_URL = 'index.pck?v=' + PACK_VER;
-const GODOT_CONFIG = {"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":53969736,"index.pck?v=20261213_1345":53969736,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":56821312,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 GODOT_CONFIG.ensureCrossOriginIsolationHeaders = Boolean(GODOT_THREADS_ENABLED);
 const engine = new Engine(GODOT_CONFIG);
@@ -721,7 +719,7 @@ const engine = new Engine(GODOT_CONFIG);
 			// Yield one paint frame before starting synchronous WASM engine initialization so Chrome stays responsive.
 			requestAnimationFrame(function () {
 				setTimeout(function () {
-					engine.config.update({
+					engine.startGame({
 						'onProgress': function (current, total) {
 							if (current > 0 && total > 0) {
 								statusProgress.max = 100;
@@ -742,12 +740,6 @@ const engine = new Engine(GODOT_CONFIG);
 								statusProgress.removeAttribute('max');
 							}
 						},
-					});
-					Promise.all([
-						engine.init(GODOT_CONFIG.executable),
-						engine.preloadFile(PACK_URL, 'index.pck'),
-					]).then(function () {
-						return engine.start();
 					}).then(() => {
 						statusProgress.max = 100;
 						statusProgress.value = 100;
