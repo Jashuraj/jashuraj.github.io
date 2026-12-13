@@ -2,7 +2,7 @@
 <html lang="en">
 	<head>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
 		<title>JASHU RAJ (THE GAME) CASE 1 | Jashu Game &amp; Jashwanth Raj Game — Play Online</title>
 		<meta name="description" content="Play JASHU RAJ (THE GAME) CASE 1 online in your browser (Jashu Game, Jashuraj Game, Jashwanth Game, Jashwanth Raj Game). 7-chapter 2.5D superhero action platformer built in Godot 4.7 by Jashwanth Raj (Jashu Raj). Also available for Android APK and Windows EXE.">
 		<meta name="keywords" content="jashu game, jashuraj game, jashwanth game, jashwanth raj game, JASHU RAJ THE GAME CASE 1, Jashu Raj Case 1 Devanagari, jashuraj.github.io, Jashwanth Raj, Jashu Raj, Jash Raj, Godot 4.7 superhero game">
@@ -115,6 +115,10 @@ body {
 	font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
 	overflow: hidden;
 	touch-action: none;
+	overscroll-behavior: none;
+	user-select: none;
+	-webkit-user-select: none;
+	-webkit-touch-callout: none;
 }
 
 #canvas {
@@ -470,7 +474,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":59908976,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":51764104,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 GODOT_CONFIG.ensureCrossOriginIsolationHeaders = Boolean(GODOT_THREADS_ENABLED);
 const engine = new Engine(GODOT_CONFIG);
@@ -705,26 +709,7 @@ const engine = new Engine(GODOT_CONFIG);
 				'Encrypted Dossier: Recover Dr. Ramesh Kumar and Project Silkline prototypes.',
 				'Perimeter Scan: Security drones and Aavartan enforcers active across rooftops.',
 			];
-			let jokeIdx = 0;
-			let smoothPct = 66;
-			let prepTimer = null;
-			const startPrepSmooth = function () {
-				if (prepTimer !== null) {
-					return;
-				}
-				statusProgress.max = 100;
-				prepTimer = setInterval(function () {
-					if (smoothPct < 99) {
-						smoothPct += smoothPct < 88 ? 2 : 1;
-						statusProgress.value = smoothPct;
-						loaderSub.textContent = 'PREPARING DEVANAGARI SKYLINE... ' + smoothPct + '%';
-					}
-					if (loaderJoke && smoothPct % 8 === 0) {
-						jokeIdx = (jokeIdx + 1) % DISPATCHES.length;
-						loaderJoke.textContent = DISPATCHES[jokeIdx];
-					}
-				}, 220);
-			};
+			let lastJokeStep = -1;
 
 			setStatusMode('progress');
 			loaderSub.textContent = 'FETCHING DEVANAGARI ASSETS... 0%';
@@ -738,22 +723,24 @@ const engine = new Engine(GODOT_CONFIG);
 						'onProgress': function (current, total) {
 							if (current > 0 && total > 0) {
 								statusProgress.max = 100;
-								const dlPct = Math.min(65, Math.round((current * 65) / total));
+								const dlPct = Math.min(99, Math.round((current * 100) / total));
 								statusProgress.value = dlPct;
-								loaderSub.textContent = 'DOWNLOADING GAME ASSETS... ' + dlPct + '%';
-								if (current >= total) {
-									startPrepSmooth();
+								const curMb = (current / 1048576).toFixed(1);
+								const totMb = (total / 1048576).toFixed(1);
+								const jokeStep = Math.floor(dlPct / 25) % DISPATCHES.length;
+								if (loaderJoke && jokeStep !== lastJokeStep) {
+									lastJokeStep = jokeStep;
+									loaderJoke.textContent = DISPATCHES[jokeStep];
 								}
+								loaderSub.textContent = current >= total
+									? 'INITIALIZING DEVANAGARI ENGINE...'
+									: ('DOWNLOADING ' + curMb + ' / ' + totMb + ' MB (' + dlPct + '%)');
 							} else {
 								statusProgress.removeAttribute('value');
 								statusProgress.removeAttribute('max');
 							}
 						},
 					}).then(() => {
-						if (prepTimer !== null) {
-							clearInterval(prepTimer);
-							prepTimer = null;
-						}
 						statusProgress.max = 100;
 						statusProgress.value = 100;
 						loaderSub.textContent = 'ENTERING DEVANAGARI... 100%';
@@ -767,10 +754,6 @@ const engine = new Engine(GODOT_CONFIG);
 							syncFullscreenPill();
 						});
 					}, function (err) {
-						if (prepTimer !== null) {
-							clearInterval(prepTimer);
-							prepTimer = null;
-						}
 						displayFailureNotice(err);
 					});
 				}, 0);
