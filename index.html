@@ -138,14 +138,23 @@ body {
 }
 
 #status {
-	background: #050b1a;
+	background: #030712;
 	display: flex;
 	flex-direction: column;
 	justify-content: flex-end;
 	align-items: center;
-	padding: 0 16px 18px 16px;
+	padding: 0 20px 18px 20px;
 	box-sizing: border-box;
 	visibility: hidden;
+}
+
+#status::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(180deg, rgba(2, 6, 23, 0.06) 0%, rgba(2, 6, 23, 0.14) 68%, rgba(2, 6, 23, 0.72) 100%);
+	pointer-events: none;
+	z-index: 1;
 }
 
 #status-splash {
@@ -155,7 +164,8 @@ body {
 	height: 100%;
 	margin: auto;
 	opacity: 1;
-	object-fit: contain;
+	object-fit: cover;
+	object-position: center center;
 	pointer-events: none;
 }
 
@@ -166,7 +176,7 @@ body {
 #status-splash.fullsize--true {
 	height: 100%;
 	width: 100%;
-	object-fit: contain;
+	object-fit: cover;
 }
 
 #status-splash.use-filter--false {
@@ -178,44 +188,61 @@ body {
 	z-index: 2;
 	display: flex;
 	flex-direction: column;
-	align-items: center;
+	align-items: stretch;
 	gap: 6px;
-	width: min(440px, 88vw);
-	padding: 11px 18px;
-	background: rgba(3, 8, 22, 0.84);
+	width: min(560px, 92vw);
+	padding: 10px 18px 12px 18px;
+	background: linear-gradient(180deg, rgba(5, 13, 30, 0.80), rgba(3, 8, 22, 0.90));
 	backdrop-filter: blur(8px);
-	border: 1px solid rgba(56, 189, 248, 0.45);
-	border-radius: 10px;
-	box-shadow: 0 18px 46px rgba(0, 0, 0, 0.78);
+	border: 1px solid rgba(34, 211, 238, 0.62);
+	border-top: 2px solid #ef4444;
+	border-radius: 6px;
+	box-shadow: 0 0 24px rgba(34, 211, 238, 0.18), 0 18px 44px rgba(0, 0, 0, 0.82);
 }
 
-@media (min-width: 780px) {
-	#loader-card {
-		align-self: flex-end;
-		width: 416px;
-		margin-right: 10px;
-	}
+#loader-brand-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
 }
 
 #loader-title {
-	font-size: 16px;
-	font-weight: 700;
-	letter-spacing: 0.08em;
+	font-size: 14px;
+	font-weight: 800;
+	letter-spacing: 0.14em;
 	color: #f8fafc;
-	text-align: center;
+	text-shadow: 0 0 10px rgba(239, 68, 68, 0.85);
+	margin: 0;
+}
+
+#loader-badge {
+	font-size: 10px;
+	font-weight: 800;
+	letter-spacing: 0.16em;
+	color: #67e8f9;
+	padding: 2px 10px;
+	border: 1px solid rgba(34, 211, 238, 0.72);
+	border-radius: 3px;
+	background: rgba(8, 47, 73, 0.62);
+	box-shadow: 0 0 10px rgba(34, 211, 238, 0.25);
 }
 
 #loader-sub {
-	font-size: 13px;
-	font-weight: 600;
-	color: #93c5fd;
-	text-align: center;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	color: #7dd3fc;
+	text-align: left;
 }
 
 #loader-joke {
-	font-size: 12px;
-	color: #e2e8f0;
-	text-align: center;
+	font-size: 11px;
+	color: #cbd5e1;
+	text-align: left;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
 }
 
 #status-progress {
@@ -500,10 +527,13 @@ html[data-theme="light"] .rotate-sub {
 		<div id="status">
 			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="Jashu Raj watching over rainy Devanagiri skyline and metro viaduct">
 			<div id="loader-card">
-				<h1 id="loader-title" style="margin:0">JASHU RAJ &mdash; THE GAME</h1>
+				<div id="loader-brand-row">
+					<h1 id="loader-title">JASHU RAJ</h1>
+					<span id="loader-badge">THE GAME</span>
+				</div>
 				<div id="loader-sub" role="status" aria-live="polite">CONNECTING TO DEVANAGARI GRID...</div>
-				<div id="loader-joke">Case File 01: Aavartan Dynamics sub-grid anomalies detected across Sector 4.</div>
 				<progress id="status-progress" aria-labelledby="loader-sub" max="100" value="0"></progress>
+				<div id="loader-joke">Case File 01: Aavartan Dynamics sub-grid anomalies detected across Sector 4.</div>
 				<div id="status-notice"></div>
 				<div id="file-help-actions">
 					<div class="cmd-box" id="srv-cmd">PLAY_WEB.bat   (or:  python -m http.server 8080)</div>
@@ -531,7 +561,7 @@ html[data-theme="light"] .rotate-sub {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":47931336,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":21311468,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 GODOT_CONFIG.ensureCrossOriginIsolationHeaders = Boolean(GODOT_THREADS_ENABLED);
 const engine = new Engine(GODOT_CONFIG);
