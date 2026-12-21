@@ -536,8 +536,7 @@ html[data-theme="light"] .rotate-sub {
 				<div id="loader-joke">Case File 01: Aavartan Dynamics sub-grid anomalies detected across Sector 4.</div>
 				<div id="status-notice"></div>
 				<div id="file-help-actions">
-					<div class="cmd-box" id="srv-cmd">PLAY_WEB.bat   (or:  python -m http.server 8080)</div>
-					<button class="btn-copy" id="copy-cmd-btn" type="button">COPY LOCAL SERVER COMMAND</button>
+					<a class="btn-copy" href="https://jashuraj.github.io/" style="text-decoration:none;display:inline-block;text-align:center;">LAUNCH ONLINE NOW</a>
 				</div>
 				<nav class="hub-links" aria-label="Game resources and developer links">
 					<a href="./about/">Game Info &amp; Controls</a>
@@ -561,7 +560,7 @@ html[data-theme="light"] .rotate-sub {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":21311468,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":25803676,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 GODOT_CONFIG.ensureCrossOriginIsolationHeaders = Boolean(GODOT_THREADS_ENABLED);
 const engine = new Engine(GODOT_CONFIG);
@@ -573,7 +572,6 @@ const engine = new Engine(GODOT_CONFIG);
 	const loaderSub = document.getElementById('loader-sub');
 	const loaderJoke = document.getElementById('loader-joke');
 	const fileHelpActions = document.getElementById('file-help-actions');
-	const copyCmdBtn = document.getElementById('copy-cmd-btn');
 	const rotateLock = document.getElementById('rotate-lock');
 	const rotateMsg = document.getElementById('rotate-msg');
 	const lockLandscapeBtn = document.getElementById('btn-lock-landscape');
@@ -824,22 +822,9 @@ const engine = new Engine(GODOT_CONFIG);
 		}
 		bootStarted = true;
 		if (window.location.protocol === 'file:') {
-			loaderSub.textContent = 'DIRECT FILE:// OPEN BLOCKED BY BROWSER SECURITY';
-			setStatusNotice(
-				'Modern browsers block WebAssembly fetch requests on local file:// URLs.\n\n'
-				+ 'To play offline right now:\n'
-				+ '1. Open this play/web folder and double-click PLAY_WEB.bat (Windows) or run PLAY_WEB.sh.\n'
-				+ '2. Or double-click play/windows/JashuRaj_Case1_Devanagari.exe or play/java/JashuRaj_Case1_Devanagari.jar.\n'
-				+ '3. Or host this folder via HTTP/HTTPS (itch.io, GitHub Pages, or localhost).'
-			);
+			loaderSub.textContent = 'REDIRECTING TO ONLINE BUILD...';
+			setStatusNotice('Local file:// blocks WebAssembly. Run PLAY_WEB.bat for offline auto-launch, or click Launch Online Now.');
 			fileHelpActions.style.display = 'flex';
-			copyCmdBtn.addEventListener('click', function () {
-				const cmd = 'python -m http.server 8080';
-				if (navigator.clipboard && navigator.clipboard.writeText) {
-					navigator.clipboard.writeText(cmd);
-					copyCmdBtn.textContent = 'COPIED: python -m http.server 8080';
-				}
-			});
 			setStatusMode('notice');
 			return;
 		}

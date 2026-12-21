@@ -3,27 +3,21 @@ setlocal
 cd /d "%~dp0"
 
 set "PY_CMD="
-where python >nul 2>nul && set "PY_CMD=python"
+where pythonw >nul 2>nul && set "PY_CMD=pythonw"
+if "%PY_CMD%"=="" (
+    where python >nul 2>nul && set "PY_CMD=python"
+)
 if "%PY_CMD%"=="" (
     where py >nul 2>nul && set "PY_CMD=py -3"
 )
 
 if not "%PY_CMD%"=="" (
-    %PY_CMD% -c "import socket; s=socket.socket(); s.bind(('127.0.0.1',0)); p=s.getsockname()[1]; s.close(); open('_port.tmp','w').write(str(p))"
-    set /p PORT=<_port.tmp
-    del _port.tmp >nul 2>nul
-    echo ============================================================
-    echo   JASHU RAJ CASE 1 - Devanagari  [Local Web Runner]
-    echo   URL: http://127.0.0.1:%PORT%/index.html
-    echo   Close this window when done playing.
-    echo ============================================================
-    start "" "http://127.0.0.1:%PORT%/index.html"
-    %PY_CMD% -c "import mimetypes, http.server; mimetypes.add_type('application/wasm','.wasm'); http.server.test(HandlerClass=http.server.SimpleHTTPRequestHandler, port=%PORT%, bind='127.0.0.1')"
-    exit /b %ERRORLEVEL%
+    start "" /B %PY_CMD% -c "import mimetypes, socket, webbrowser, http.server, functools, os, threading, time; mimetypes.add_type('application/wasm','.wasm'); s=socket.socket(); s.bind(('127.0.0.1',0)); p=s.getsockname()[1]; s.close(); url=f'http://127.0.0.1:{p}/index.html'; h=functools.partial(http.server.SimpleHTTPRequestHandler, directory=os.getcwd()); srv=http.server.ThreadingHTTPServer(('127.0.0.1',p),h); threading.Thread(target=lambda:(time.sleep(0.35),webbrowser.open(url)),daemon=True).start(); srv.serve_forever()"
+    exit /b 0
 )
 
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$c = Get-Content -LiteralPath '%~f0' -Raw; $m = '###PS' + '_BODY###'; $i = $c.IndexOf($m); & ([ScriptBlock]::Create($c.Substring($i + $m.Length)))"
-exit /b %ERRORLEVEL%
+start "" /MIN powershell -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -Command "$c=Get-Content -LiteralPath '%~f0' -Raw;$m='###PS'+'_BODY###';$i=$c.IndexOf($m);& ([ScriptBlock]::Create($c.Substring($i+$m.Length)))"
+exit /b 0
 
 ###PS_BODY###
 $ErrorActionPreference = 'Stop'
@@ -34,10 +28,8 @@ $prefix = "http://127.0.0.1:$port/"
 $listener = New-Object System.Net.HttpListener
 $listener.Prefixes.Add($prefix)
 $listener.Start()
-$mimes = @{ '.html'='text/html; charset=utf-8'; '.js'='application/javascript; charset=utf-8'; '.wasm'='application/wasm'; '.pck'='application/octet-stream'; '.png'='image/png'; '.ico'='image/x-icon' }
-$url = "${prefix}index.html"
-Write-Host "Running JASHU RAJ CASE 1 - Devanagari at: $url" -ForegroundColor Green
-Start-Process $url
+$mimes = @{ '.html'='text/html; charset=utf-8'; '.js'='application/javascript; charset=utf-8'; '.wasm'='application/wasm'; '.pck'='application/octet-stream'; '.png'='image/png'; '.webp'='image/webp'; '.ico'='image/x-icon' }
+Start-Process "${prefix}index.html"
 try {
     while ($listener.IsListening) {
         $ctx = $listener.GetContext()
