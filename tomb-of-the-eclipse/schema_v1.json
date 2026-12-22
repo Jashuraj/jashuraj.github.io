@@ -1,0 +1,251 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jashuraj.github.io/tomb-of-the-eclipse/schema_v1.json",
+  "title": "Jashu Tomb of the Eclipse Level Layout v1",
+  "description": "Shared JSON format for exporting, validating, editing, and applying Levels 1-20 safely.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "meta",
+    "geometry",
+    "props",
+    "enemies",
+    "gates_and_switches",
+    "collectibles_and_story"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "meta": {
+      "type": "object",
+      "required": ["level_num", "slug", "title", "length_m", "backdrop_file", "bgm_track", "biome_texture", "spawn_point", "floor_top_y"],
+      "properties": {
+        "level_num": { "type": "integer", "minimum": 1, "maximum": 60 },
+        "slug": { "type": "string", "pattern": "^s1_l[0-9]{2}_[a-z0-9_]+$" },
+        "title": { "type": "string", "minLength": 1 },
+        "length_m": { "type": "number", "exclusiveMinimum": 0 },
+        "backdrop_file": { "type": "string" },
+        "bgm_track": { "type": "string" },
+        "biome_texture": { "type": "string" },
+        "spawn_point": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "floor_top_y": { "type": "number", "default": 0.0 }
+      }
+    },
+    "geometry": {
+      "type": "object",
+      "required": ["floors", "wall_runs", "platforms", "kill_zones"],
+      "properties": {
+        "floors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "x_start", "x_end", "top_y", "depth_z_min", "depth_z_max", "thickness", "style"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "x_start": { "type": "number" },
+              "x_end": { "type": "number" },
+              "top_y": { "type": "number" },
+              "depth_z_min": { "type": "number" },
+              "depth_z_max": { "type": "number" },
+              "thickness": { "type": "number", "exclusiveMinimum": 0 },
+              "style": { "type": "string" }
+            }
+          }
+        },
+        "wall_runs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "x_start", "x_end", "base_y", "height", "weight_shift_required"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "x_start": { "type": "number" },
+              "x_end": { "type": "number" },
+              "base_y": { "type": "number" },
+              "height": { "type": "number", "exclusiveMinimum": 0 },
+              "weight_shift_required": { "type": "boolean" }
+            }
+          }
+        },
+        "platforms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "x", "y", "width", "height", "supported_by", "breakaway_delay_s"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "width": { "type": "number", "exclusiveMinimum": 0 },
+              "height": { "type": "number", "exclusiveMinimum": 0 },
+              "supported_by": { "type": "string" },
+              "breakaway_delay_s": { "type": "number", "minimum": 0 }
+            }
+          }
+        },
+        "kill_zones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["x_start", "x_end", "top_y"],
+            "properties": {
+              "x_start": { "type": "number" },
+              "x_end": { "type": "number" },
+              "top_y": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "props": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "prop_id", "x", "y", "z", "scale", "flip_h", "grounded_to_floor", "tint_hex", "note"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "prop_id": { "type": "string", "minLength": 1 },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "z": { "type": "number" },
+          "rot_y_deg": { "type": "number" },
+          "priority": { "type": "integer", "minimum": -10, "maximum": 20 },
+          "scale": { "type": "number", "exclusiveMinimum": 0 },
+          "flip_h": { "type": "boolean" },
+          "grounded_to_floor": { "type": "boolean" },
+          "airborne": { "type": "boolean" },
+          "tint_hex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+          "note": { "type": "string" },
+          "behavior": {
+            "type": "object",
+            "properties": {
+              "mode": { "type": "string" },
+              "solid": { "type": "boolean" },
+              "hidden_in_play": { "type": "boolean" },
+              "amp": { "type": "number" },
+              "speed": { "type": "number" },
+              "damage": { "type": "integer" }
+            }
+          }
+        }
+      }
+    },
+    "enemies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "archetype_id", "wave_id", "x", "y", "z", "facing", "aggro_range", "patrol_min_x", "patrol_max_x", "is_boss"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "archetype_id": { "type": "string", "minLength": 1 },
+          "wave_id": { "type": "string" },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "z": { "type": "number" },
+          "facing": { "type": "integer", "enum": [-1, 1] },
+          "aggro_range": { "type": "number", "exclusiveMinimum": 0 },
+          "patrol_min_x": { "type": "number" },
+          "patrol_max_x": { "type": "number" },
+          "is_boss": { "type": "boolean" }
+        }
+      }
+    },
+    "gates_and_switches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "x", "y", "z", "unlocks_gate_id", "rule_label", "target_count"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "type": { "type": "string" },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "z": { "type": "number" },
+          "unlocks_gate_id": { "type": "string" },
+          "rule_label": { "type": "string" },
+          "target_count": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "collectibles_and_story": {
+      "type": "object",
+      "required": ["shards", "checkpoints", "lore_notes", "story_beats", "lane_portals"],
+      "properties": {
+        "shards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "x", "y", "z"],
+            "properties": {
+              "id": { "type": "string" },
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "z": { "type": "number" }
+            }
+          }
+        },
+        "checkpoints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "x", "y", "z"],
+            "properties": {
+              "id": { "type": "string" },
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "z": { "type": "number" }
+            }
+          }
+        },
+        "lore_notes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "x", "y", "z", "dialogue_id"],
+            "properties": {
+              "id": { "type": "string" },
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "z": { "type": "number" },
+              "dialogue_id": { "type": "string" }
+            }
+          }
+        },
+        "story_beats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "x_trigger", "dialogue_id", "beat_type"],
+            "properties": {
+              "id": { "type": "string" },
+              "x_trigger": { "type": "number" },
+              "dialogue_id": { "type": "string" },
+              "beat_type": { "type": "string" }
+            }
+          }
+        },
+        "lane_portals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "from_x", "from_z", "to_x", "to_z"],
+            "properties": {
+              "id": { "type": "string" },
+              "from_x": { "type": "number" },
+              "from_z": { "type": "number" },
+              "to_x": { "type": "number" },
+              "to_z": { "type": "number" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
