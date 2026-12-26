@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JASHU: Tomb of the Eclipse — Play &amp; Download</title>
+  <meta name="description" content="Play JASHU: Tomb of the Eclipse in your browser or download the minimal-size Android APK and Windows EXE builds.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090b10;
+      --surface: #12151e;
+      --surface-hover: #171b27;
+      --border: rgba(214, 174, 92, 0.34);
+      --border-strong: rgba(242, 202, 108, 0.78);
+      --gold: #e6bf68;
+      --gold-bright: #fae096;
+      --cyan: #3ee3f5;
+      --text: #f3ede0;
+      --muted: #a6a094;
+      --radius: 12px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(230, 191, 104, 0.14), transparent 65%),
+        radial-gradient(ellipse 60% 40% at 85% 95%, rgba(62, 227, 245, 0.08), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: clamp(1rem, 2.5vw, 2.5rem);
+    }
+
+    .shell {
+      max-inline-size: 1080px;
+      margin-inline: auto;
+      display: grid;
+      gap: clamp(1.25rem, 3vw, 2.25rem);
+    }
+
+    header.hero {
+      text-align: center;
+      display: grid;
+      gap: 0.6rem;
+      padding-block: clamp(0.75rem, 2vw, 1.5rem);
+    }
+
+    .eyebrow {
+      margin: 0;
+      font-size: clamp(0.75rem, 0.7rem + 0.25vw, 0.9rem);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.85rem, 1.2rem + 2.6vw, 3.2rem);
+      letter-spacing: 0.06em;
+      color: var(--gold-bright);
+      text-wrap: balance;
+    }
+
+    .tagline {
+      margin: 0 auto;
+      max-inline-size: 56ch;
+      font-size: clamp(0.95rem, 0.9rem + 0.25vw, 1.125rem);
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 1.15rem;
+    }
+
+    article.card {
+      container-type: inline-size;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: 0.85rem;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.3rem;
+      transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+    }
+
+    article.card:hover,
+    article.card:has(a:focus-visible) {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    article.card header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    article.card h2 {
+      margin: 0;
+      font-size: clamp(1.1rem, 1rem + 0.35vw, 1.32rem);
+      color: var(--gold-bright);
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--cyan);
+      white-space: nowrap;
+    }
+
+    article.card p,
+    article.card ul {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    article.card ul {
+      padding-inline-start: 1.15rem;
+      display: grid;
+      gap: 0.28rem;
+    }
+
+    article.card footer {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      padding-top: 0.25rem;
+    }
+
+    a.cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1 1 auto;
+      min-height: 44px;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 650;
+      font-size: 0.95rem;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      border: 1.5px solid var(--border-strong);
+      background: linear-gradient(180deg, rgba(230, 191, 104, 0.22), rgba(168, 122, 34, 0.26));
+      color: var(--gold-bright);
+    }
+
+    a.cta:hover {
+      background: linear-gradient(180deg, rgba(230, 191, 104, 0.34), rgba(168, 122, 34, 0.42));
+    }
+
+    a.cta:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 2px;
+    }
+
+    .notes {
+      background: rgba(18, 21, 30, 0.72);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .notes h2 {
+      margin: 0 0 0.45rem;
+      font-size: 1rem;
+      color: var(--gold);
+    }
+
+    .notes ul {
+      margin: 0;
+      padding-inline-start: 1.2rem;
+      display: grid;
+      gap: 0.25rem;
+    }
+
+    footer.page-foot {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">Season 1 &middot; The Second Crown</p>
+      <h1>JASHU: Tomb of the Eclipse</h1>
+      <p class="tagline">Play online in your browser or grab the compact Android APK and Windows EXE builds with custom editable DPAD and touch controls.</p>
+    </header>
+
+    <section class="grid" aria-label="Game builds">
+      <article class="card">
+        <header>
+          <h2>Web Browser</h2>
+          <span class="badge" id="size-web">HTML5</span>
+        </header>
+        <p>Launch instantly with zero installation. Single-threaded GL Compatibility build works across desktop and mobile browsers without special server headers.</p>
+        <footer>
+          <a class="cta" href="index.html">Play Now</a>
+        </footer>
+      </article>
+
+      <article class="card">
+        <header>
+          <h2>Android APK</h2>
+          <span class="badge" id="size-apk">ARM64</span>
+        </header>
+        <div>
+          <p>Signed arm64-v8a package ready for sideloading on Android phones and tablets.</p>
+          <ul>
+            <li>Built-in editable DPAD &amp; action buttons</li>
+            <li>Per-control drag, size &amp; opacity sliders</li>
+            <li>Layout persists across sessions</li>
+          </ul>
+        </div>
+        <footer>
+          <a class="cta" href="downloads/JashuTombOfTheEclipse.apk" download>Download APK</a>
+        </footer>
+      </article>
+
+      <article class="card">
+        <header>
+          <h2>Windows PC</h2>
+          <span class="badge" id="size-win">WIN64 ZIP</span>
+        </header>
+        <p>Extract the ZIP archive and run <code>JashuTombOfTheEclipse.exe</code>. Compressed music and WebP backdrop packs keep download size minimal.</p>
+        <footer>
+          <a class="cta" href="downloads/JashuTombOfTheEclipse-win64.zip" download>Download EXE ZIP</a>
+        </footer>
+      </article>
+    </section>
+
+    <section class="notes" aria-label="Editable HUD notes">
+      <h2>Editable Mobile Controls</h2>
+      <ul>
+        <li>Open <strong>Settings</strong> or <strong>Pause</strong> and tap <strong>EDIT TOUCH HUD &amp; DPAD</strong>.</li>
+        <li>Drag the DPAD or any action button anywhere inside the safe frame.</li>
+        <li>Adjust <strong>SIZE</strong> (0.60x to 1.60x) and <strong>OPACITY</strong> (25% to 100%) per control, then tap <strong>SAVE LAYOUT</strong>.</li>
+      </ul>
+    </section>
+
+    <footer class="page-foot">
+      Jashuraj Studios &middot; Godot 4.7.2 &middot; GL Compatibility
+    </footer>
+  </main>
+
+  <script>
+    fetch('sizes.json').then(r => r.ok ? r.json() : null).then(d => {
+      if (!d) return;
+      if (d.web_gz_mb) document.getElementById('size-web').textContent = `~${d.web_gz_mb} MB gz`;
+      if (d.apk_mb) document.getElementById('size-apk').textContent = `${d.apk_mb} MB APK`;
+      if (d.win_zip_mb) document.getElementById('size-win').textContent = `${d.win_zip_mb} MB ZIP`;
+    }).catch(() => {});
+  </script>
+</body>
+</html>
