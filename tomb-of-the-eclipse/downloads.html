@@ -2,274 +2,558 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JASHU: Tomb of the Eclipse — Play &amp; Download</title>
-  <meta name="description" content="Play JASHU: Tomb of the Eclipse in your browser or download the minimal-size Android APK and Windows EXE builds.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>JASHU: Tomb of the Eclipse Download — Web, Windows &amp; Android</title>
+  <meta name="description" content="JASHU: Tomb of the Eclipse Season 1 downloads. Play the browser preview, check Windows x64 and Android APK status, SHA-256 checksums, requirements, and FAQ.">
+  <meta name="author" content="Jashwanth Raj">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html">
+  <link rel="icon" type="image/png" href="index.icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jashu Raj Games">
+  <meta property="og:title" content="JASHU: Tomb of the Eclipse — Downloads &amp; Release Status">
+  <meta property="og:description" content="Official downloads page for Season 1: The Second Crown. Browser preview, Windows x64 ZIP, Android APK status, checksums, and setup instructions.">
+  <meta property="og:url" content="https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html">
+  <meta property="og:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@J45HUR4J">
+  <meta name="twitter:title" content="JASHU: Tomb of the Eclipse — Downloads &amp; Release Status">
+  <meta name="twitter:description" content="Browser preview, Windows x64 ZIP, Android APK status, requirements, and SHA-256 checksums.">
+  <meta name="twitter:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Jashu Raj Games",
+            "item": "https://jashuraj.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "JASHU: Tomb of the Eclipse",
+            "item": "https://jashuraj.github.io/tomb-of-the-eclipse/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Downloads",
+            "item": "https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html"
+          }
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://jashuraj.github.io/tomb-of-the-eclipse/#game",
+        "name": "JASHU: TOMB OF THE ECLIPSE",
+        "alternateName": "The Second Crown — Season 1",
+        "url": "https://jashuraj.github.io/tomb-of-the-eclipse/",
+        "downloadUrl": "https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html",
+        "genre": ["Action", "Adventure", "Horror"],
+        "gamePlatform": ["Web Browser", "Android", "Windows"],
+        "image": "https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg",
+        "author": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"},
+        "creator": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"},
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://jashwanth-raj.github.io/#jashwanth-raj",
+        "name": "Jashwanth Raj",
+        "url": "https://jashwanth-raj.github.io/"
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       color-scheme: dark;
-      --bg: #090b10;
-      --surface: #12151e;
-      --surface-hover: #171b27;
-      --border: rgba(214, 174, 92, 0.34);
-      --border-strong: rgba(242, 202, 108, 0.78);
-      --gold: #e6bf68;
-      --gold-bright: #fae096;
-      --cyan: #3ee3f5;
-      --text: #f3ede0;
-      --muted: #a6a094;
+      --bg: #080604;
+      --surface: #120f0c;
+      --surface-alt: #18130e;
+      --border: rgba(212, 169, 77, 0.36);
+      --border-hi: rgba(250, 214, 112, 0.82);
+      --gold: #d9b057;
+      --gold-hi: #fad670;
+      --teal: #3ed6c9;
+      --amber: #f0a848;
+      --crimson: #e06a5c;
+      --text: #f5ecda;
+      --muted: #b7ad9a;
       --radius: 12px;
     }
 
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
+    *, *::before, *::after { box-sizing: border-box; }
 
     body {
       margin: 0;
       min-height: 100dvh;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      overflow-x: clip;
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
       background:
-        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(230, 191, 104, 0.14), transparent 65%),
-        radial-gradient(ellipse 60% 40% at 85% 95%, rgba(62, 227, 245, 0.08), transparent 60%),
+        radial-gradient(ellipse 80% 45% at 50% 0%, rgba(212, 160, 58, 0.16), transparent 65%),
+        radial-gradient(ellipse 55% 38% at 92% 96%, rgba(62, 214, 201, 0.08), transparent 60%),
         var(--bg);
       color: var(--text);
-      line-height: 1.5;
-      padding: clamp(1rem, 2.5vw, 2.5rem);
+      line-height: 1.55;
+      padding: clamp(0.9rem, 2.5vw, 2.2rem);
+    }
+
+    a { color: var(--gold-hi); }
+    a:focus-visible, summary:focus-visible, button:focus-visible {
+      outline: 2px solid var(--teal);
+      outline-offset: 2px;
     }
 
     .shell {
-      max-inline-size: 1080px;
+      max-inline-size: 1120px;
       margin-inline: auto;
       display: grid;
-      gap: clamp(1.25rem, 3vw, 2.25rem);
+      grid-template-columns: minmax(0, 1fr);
+      gap: clamp(1.2rem, 2.8vw, 2rem);
     }
+    .shell > *, article.card, article.card > *, .two-col > * { min-inline-size: 0; }
+    code { overflow-wrap: anywhere; }
+    .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 
-    header.hero {
-      text-align: center;
-      display: grid;
-      gap: 0.6rem;
-      padding-block: clamp(0.75rem, 2vw, 1.5rem);
-    }
-
-    .eyebrow {
-      margin: 0;
-      font-size: clamp(0.75rem, 0.7rem + 0.25vw, 0.9rem);
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(1.85rem, 1.2rem + 2.6vw, 3.2rem);
-      letter-spacing: 0.06em;
-      color: var(--gold-bright);
-      text-wrap: balance;
-    }
-
-    .tagline {
-      margin: 0 auto;
-      max-inline-size: 56ch;
-      font-size: clamp(0.95rem, 0.9rem + 0.25vw, 1.125rem);
+    nav.crumbs {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.85rem;
       color: var(--muted);
     }
+    nav.crumbs ol {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      align-items: center;
+    }
+    nav.crumbs li + li::before { content: "/"; margin-inline-end: 0.45rem; color: var(--gold); }
+    nav.crumbs a { text-decoration: none; color: var(--gold); }
+    nav.crumbs a:hover { color: var(--gold-hi); text-decoration: underline; }
+
+    .hero {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+      background: #0d0a07;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.6);
+    }
+    .hero img {
+      display: block;
+      width: 100%;
+      height: clamp(220px, 34vw, 410px);
+      object-fit: cover;
+      object-position: center 32%;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(8, 6, 4, 0.96) 0%, rgba(8, 6, 4, 0.62) 48%, rgba(8, 6, 4, 0.14) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: clamp(1.2rem, 3vw, 2.2rem);
+      gap: 0.45rem;
+    }
+    .eyebrow {
+      margin: 0;
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-hi);
+      font-weight: 700;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Palatino Linotype", Palatino, serif;
+      font-size: clamp(1.65rem, 1.2rem + 2.4vw, 2.9rem);
+      letter-spacing: 0.05em;
+      color: #fff5da;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.85);
+    }
+    .tagline {
+      margin: 0;
+      max-inline-size: 64ch;
+      color: #dfd5c2;
+      font-size: clamp(0.92rem, 0.88rem + 0.25vw, 1.05rem);
+    }
+
+    .status-banner {
+      background: rgba(34, 21, 14, 0.92);
+      border: 1.5px solid rgba(240, 168, 72, 0.58);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      display: grid;
+      gap: 0.35rem;
+    }
+    .status-banner strong { color: var(--amber); letter-spacing: 0.04em; }
+    .status-banner p { margin: 0; font-size: 0.92rem; color: #e4dac6; }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-      gap: 1.15rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+      gap: 1.1rem;
     }
 
     article.card {
-      container-type: inline-size;
       display: grid;
       grid-template-rows: auto 1fr auto;
       gap: 0.85rem;
       background: var(--surface);
       border: 1.5px solid var(--border);
       border-radius: var(--radius);
-      padding: 1.3rem;
-      transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+      padding: 1.25rem;
+      transition: border-color 160ms ease, background-color 160ms ease;
     }
-
-    article.card:hover,
-    article.card:has(a:focus-visible) {
-      background: var(--surface-hover);
-      border-color: var(--border-strong);
-      transform: translateY(-2px);
+    article.card:hover {
+      background: var(--surface-alt);
+      border-color: var(--border-hi);
     }
-
     article.card header {
       display: flex;
-      align-items: baseline;
       justify-content: space-between;
-      gap: 0.75rem;
+      align-items: flex-start;
+      gap: 0.6rem;
       flex-wrap: wrap;
     }
-
     article.card h2 {
       margin: 0;
-      font-size: clamp(1.1rem, 1rem + 0.35vw, 1.32rem);
-      color: var(--gold-bright);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+      color: var(--gold-hi);
     }
-
     .badge {
-      font-size: 0.75rem;
-      font-weight: 600;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
       padding: 0.2rem 0.55rem;
       border-radius: 999px;
       border: 1px solid var(--border);
-      color: var(--cyan);
+      color: var(--teal);
       white-space: nowrap;
     }
-
-    article.card p,
-    article.card ul {
-      margin: 0;
-      font-size: 0.94rem;
-      color: var(--muted);
+    .badge.pending {
+      color: var(--amber);
+      border-color: rgba(240, 168, 72, 0.58);
+      background: rgba(240, 168, 72, 0.10);
     }
-
-    article.card ul {
-      padding-inline-start: 1.15rem;
+    .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .meta-list {
+      margin: 0.7rem 0 0;
+      padding: 0;
+      list-style: none;
       display: grid;
       gap: 0.28rem;
+      font-size: 0.83rem;
+      color: #d7ccb6;
+    }
+    .meta-list code, .hash {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.74rem;
+      color: #e8c97a;
+      word-break: break-all;
     }
 
-    article.card footer {
-      display: flex;
-      gap: 0.65rem;
-      flex-wrap: wrap;
-      padding-top: 0.25rem;
+    .cta-stack {
+      display: grid;
+      gap: 0.5rem;
     }
-
-    a.cta {
+    a.cta, span.cta-disabled {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      flex: 1 1 auto;
       min-height: 44px;
-      padding: 0.6rem 1.1rem;
+      padding: 0.55rem 1rem;
       border-radius: 8px;
-      font-weight: 650;
-      font-size: 0.95rem;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
       text-decoration: none;
-      letter-spacing: 0.04em;
-      border: 1.5px solid var(--border-strong);
-      background: linear-gradient(180deg, rgba(230, 191, 104, 0.22), rgba(168, 122, 34, 0.26));
-      color: var(--gold-bright);
+      text-align: center;
+    }
+    a.cta {
+      border: 1.5px solid var(--border-hi);
+      background: linear-gradient(135deg, #c8a45d, #9b7028);
+      color: #0b0805;
+    }
+    a.cta:hover { background: linear-gradient(135deg, #e6c373, #bb8c38); }
+    a.cta.secondary {
+      background: rgba(212, 169, 77, 0.12);
+      color: var(--gold-hi);
+      border-color: var(--border);
+      font-size: 0.79rem;
+      min-height: 38px;
+    }
+    a.cta.secondary:hover { background: rgba(212, 169, 77, 0.24); border-color: var(--border-hi); }
+    span.cta-disabled {
+      border: 1px dashed rgba(240, 168, 72, 0.55);
+      background: rgba(240, 168, 72, 0.08);
+      color: var(--amber);
+      cursor: not-allowed;
+      font-size: 0.8rem;
     }
 
-    a.cta:hover {
-      background: linear-gradient(180deg, rgba(230, 191, 104, 0.34), rgba(168, 122, 34, 0.42));
-    }
-
-    a.cta:focus-visible {
-      outline: 2px solid var(--cyan);
-      outline-offset: 2px;
-    }
-
-    .notes {
-      background: rgba(18, 21, 30, 0.72);
+    section.panel {
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 1rem 1.25rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    .notes h2 {
-      margin: 0 0 0.45rem;
-      font-size: 1rem;
-      color: var(--gold);
-    }
-
-    .notes ul {
-      margin: 0;
-      padding-inline-start: 1.2rem;
+      padding: clamp(1rem, 2.5vw, 1.5rem);
       display: grid;
-      gap: 0.25rem;
+      gap: 0.85rem;
     }
+    section.panel h2 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+      color: var(--gold-hi);
+      letter-spacing: 0.04em;
+    }
+    section.panel h3 { margin: 0.35rem 0 0.25rem; font-size: 1rem; color: var(--teal); }
+    section.panel p, section.panel li { font-size: 0.92rem; color: #ddd2be; }
+    section.panel ul, section.panel ol { margin: 0; padding-inline-start: 1.25rem; display: grid; gap: 0.3rem; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+      gap: 1rem;
+    }
+    table.req {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    table.req th, table.req td {
+      text-align: left;
+      padding: 0.5rem 0.65rem;
+      border-bottom: 1px solid rgba(212, 169, 77, 0.22);
+      vertical-align: top;
+    }
+    table.req th { color: var(--gold-hi); font-weight: 700; }
+
+    details.faq-item {
+      border: 1px solid rgba(212, 169, 77, 0.26);
+      border-radius: 8px;
+      padding: 0.7rem 0.95rem;
+      background: rgba(24, 19, 14, 0.65);
+    }
+    details.faq-item summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #f4e6c7;
+      font-size: 0.95rem;
+    }
+    details.faq-item p { margin: 0.5rem 0 0; color: var(--muted); }
 
     footer.page-foot {
-      text-align: center;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid rgba(212, 169, 77, 0.24);
+      font-size: 0.84rem;
       color: var(--muted);
-      font-size: 0.82rem;
+    }
+    footer.page-foot a { text-decoration: none; color: var(--gold); }
+    footer.page-foot a:hover { color: var(--gold-hi); text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      .hero img { height: 240px; }
+      .hero-scrim { position: static; background: linear-gradient(180deg, rgba(18, 14, 10, 0.96), #0d0a07); }
+      .badge { white-space: normal; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
     }
   </style>
 </head>
 <body>
   <main class="shell">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Jashu Raj Games</a></li>
+        <li><a href="./">JASHU: Tomb of the Eclipse</a></li>
+        <li aria-current="page">Downloads</li>
+      </ol>
+      <a href="../">&larr; Back to All Games</a>
+    </nav>
+
     <header class="hero">
-      <p class="eyebrow">Season 1 &middot; The Second Crown</p>
-      <h1>JASHU: Tomb of the Eclipse</h1>
-      <p class="tagline">Play online in your browser or grab the compact Android APK and Windows EXE builds with custom editable DPAD and touch controls.</p>
+      <img src="cover.jpg" alt="JASHU: Tomb of the Eclipse key art featuring Egyptian ruins and solar eclipse" width="1280" height="720" fetchpriority="high">
+      <div class="hero-scrim">
+        <p class="eyebrow">Season 1 &middot; The Second Crown</p>
+        <h1>JASHU: Tomb of the Eclipse Downloads</h1>
+        <p class="tagline">A 2.5D action-adventure and action-horror treasure hunt created by Jashwanth Raj in Godot 4.7.2. Play the hosted browser preview or inspect platform release status, checksums, and setup guides.</p>
+      </div>
     </header>
 
-    <section class="grid" aria-label="Game builds">
-      <article class="card">
-        <header>
-          <h2>Web Browser</h2>
-          <span class="badge" id="size-web">HTML5</span>
-        </header>
-        <p>Launch instantly with zero installation. Single-threaded GL Compatibility build works across desktop and mobile browsers without special server headers.</p>
-        <footer>
-          <a class="cta" href="index.html">Play Now</a>
-        </footer>
-      </article>
+    <aside id="release-status" class="status-banner" role="note" aria-label="Current release status">
+      <strong>Release Status: PUBLIC RELEASE VALIDATION PENDING</strong>
+      <p>The next Season 1 build is held in validation pending publisher contact details, legal review, production cloud leaderboard setup, signed Android release keystore testing, clean-machine Windows QA, and final audio checks. Older December 26, 2026 preview files remain available below clearly labeled as legacy previews so you know their exact build date and SHA-256 digest.</p>
+    </aside>
 
-      <article class="card">
+    <section class="grid" aria-label="Platform downloads">
+      <article class="card" id="web">
         <header>
-          <h2>Android APK</h2>
-          <span class="badge" id="size-apk">ARM64</span>
+          <h2>Play in Browser</h2>
+          <span class="badge">Live Dec 26 Preview</span>
         </header>
         <div>
-          <p>Signed arm64-v8a package ready for sideloading on Android phones and tablets.</p>
-          <ul>
-            <li>Built-in editable DPAD &amp; action buttons</li>
-            <li>Per-control drag, size &amp; opacity sliders</li>
-            <li>Layout persists across sessions</li>
+          <p>Launch the single-threaded GL Compatibility WebAssembly build directly in desktop or mobile browsers with no installation.</p>
+          <ul class="meta-list">
+            <li><strong>Build date:</strong> 2026-12-26 (earlier preview)</li>
+            <li><strong>Engine:</strong> Godot 4.7.2 (GL Compatibility)</li>
+            <li><strong>Data size:</strong> ~26.1 MB gzipped (older PCK: 20.5 MB)</li>
           </ul>
         </div>
-        <footer>
-          <a class="cta" href="downloads/JashuTombOfTheEclipse.apk" download>Download APK</a>
-        </footer>
+        <div class="cta-stack">
+          <a class="cta" href="index.html">Play Browser Preview</a>
+        </div>
       </article>
 
-      <article class="card">
+      <article class="card" id="windows">
         <header>
-          <h2>Windows PC</h2>
-          <span class="badge" id="size-win">WIN64 ZIP</span>
+          <h2>Windows x64</h2>
+          <span class="badge pending">Validation Pending</span>
         </header>
-        <p>Extract the ZIP archive and run <code>JashuTombOfTheEclipse.exe</code>. Compressed music and WebP backdrop packs keep download size minimal.</p>
-        <footer>
-          <a class="cta" href="downloads/JashuTombOfTheEclipse-win64.zip" download>Download EXE ZIP</a>
-        </footer>
+        <div>
+          <p>Full desktop ZIP archive containing <code>JashuTombOfTheEclipse.exe</code> and required PCK data. Extract all files before running.</p>
+          <ul class="meta-list">
+            <li><strong>Latest Season 1:</strong> Clean-machine QA pending</li>
+            <li><strong>Signature:</strong> Unsigned (SmartScreen prompt expected)</li>
+            <li><strong>Prev. preview:</strong> 52.5 MB ZIP (2026-12-26)</li>
+            <li><strong>SHA-256:</strong> <span class="hash">fca0ea960bd0bbf18f42f4d2f2c16e70027c5e90f57e1066c2cbe9df90e736c0</span></li>
+          </ul>
+        </div>
+        <div class="cta-stack">
+          <span class="cta-disabled" aria-disabled="true">New Release: Coming Soon</span>
+          <a class="cta secondary" href="downloads/JashuTombOfTheEclipse-win64.zip" download>Previous Dec 26 Preview ZIP</a>
+        </div>
+      </article>
+
+      <article class="card" id="android">
+        <header>
+          <h2>Android APK</h2>
+          <span class="badge pending">Signing Pending</span>
+        </header>
+        <div>
+          <p>arm64-v8a Android build with built-in editable touch HUD and DPAD layout controls for phones and tablets.</p>
+          <ul class="meta-list">
+            <li><strong>Latest Season 1:</strong> Release keystore &amp; device QA pending</li>
+            <li><strong>Prev. preview:</strong> 43.7 MB APK (2026-12-26, unverified legacy build)</li>
+            <li><strong>SHA-256:</strong> <span class="hash">fa3fc2ebf97760a401b920cc2ad5948fcb23a6673ab392a01a4c70ca5ee1f037</span></li>
+          </ul>
+        </div>
+        <div class="cta-stack">
+          <span class="cta-disabled" aria-disabled="true">Signed Release: Coming Soon</span>
+          <a class="cta secondary" href="downloads/JashuTombOfTheEclipse.apk" download>Previous Dec 26 Preview APK</a>
+        </div>
+      </article>
+
+      <article class="card" id="web-zip">
+        <header>
+          <h2>Web Offline ZIP</h2>
+          <span class="badge pending">Validation Pending</span>
+        </header>
+        <div>
+          <p>Complete offline HTML5 bundle containing <code>index.html</code>, JS loader, WASM, PCK, and audio worklets for local HTTP hosting.</p>
+          <ul class="meta-list">
+            <li><strong>Latest Season 1:</strong> Browser matrix QA pending</li>
+            <li><strong>Prev. preview:</strong> 26.2 MB ZIP (2026-12-26)</li>
+            <li><strong>SHA-256:</strong> <span class="hash">4708507873f7306aafe18a89c474855173dcb6f2f272eda1b10df8b8bbbc852c</span></li>
+          </ul>
+        </div>
+        <div class="cta-stack">
+          <span class="cta-disabled" aria-disabled="true">New Package: Coming Soon</span>
+          <a class="cta secondary" href="downloads/JashuTombOfTheEclipse-web.zip" download>Previous Dec 26 Preview ZIP</a>
+        </div>
       </article>
     </section>
 
-    <section class="notes" aria-label="Editable HUD notes">
-      <h2>Editable Mobile Controls</h2>
-      <ul>
-        <li>Open <strong>Settings</strong> or <strong>Pause</strong> and tap <strong>EDIT TOUCH HUD &amp; DPAD</strong>.</li>
-        <li>Drag the DPAD or any action button anywhere inside the safe frame.</li>
-        <li>Adjust <strong>SIZE</strong> (0.60x to 1.60x) and <strong>OPACITY</strong> (25% to 100%) per control, then tap <strong>SAVE LAYOUT</strong>.</li>
-      </ul>
+    <section class="panel" aria-labelledby="install-heading">
+      <h2 id="install-heading">Installation &amp; Editable Touch Controls</h2>
+      <div class="two-col">
+        <div>
+          <h3>Windows PC</h3>
+          <ol>
+            <li>Download the ZIP package and verify its SHA-256 hash using PowerShell <code>Get-FileHash</code>.</li>
+            <li>Extract all files into one folder. Keep the <code>.exe</code> and <code>.pck</code> files side by side.</li>
+            <li>Launch <code>JashuTombOfTheEclipse.exe</code>. Unsigned builds trigger Windows SmartScreen warnings.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Android &amp; Mobile Controls</h3>
+          <ol>
+            <li>Install only builds whose SHA-256 hash matches the published checksum.</li>
+            <li>Open <strong>Settings</strong> or <strong>Pause</strong> and tap <strong>EDIT TOUCH HUD &amp; DPAD</strong>.</li>
+            <li>Drag controls, adjust size (0.60x to 1.60x) and opacity (25% to 100%), then tap <strong>SAVE LAYOUT</strong>.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="requirements" class="panel" aria-labelledby="req-heading">
+      <h2 id="req-heading">Estimated System Requirements</h2>
+      <p>Estimates below reflect the Godot 4.7.2 GL Compatibility build. Final specifications will be updated after clean-machine and device testing.</p>
+      <div class="table-wrap">
+      <table class="req">
+        <thead>
+          <tr><th>Platform</th><th>Minimum (Estimated)</th><th>Recommended (Estimated)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Windows</td><td>Windows 10 64-bit, dual-core CPU, 4 GB RAM, OpenGL 3.3 GPU</td><td>Windows 10/11 64-bit, quad-core CPU, 8 GB RAM, dedicated GPU</td></tr>
+          <tr><td>Android</td><td>Android 9+ (arm64-v8a), 3 GB RAM, OpenGL ES 3.0</td><td>Android 11+ (arm64-v8a), 6 GB+ RAM</td></tr>
+          <tr><td>Web Browser</td><td>Current Chrome, Edge, or Firefox with WebGL 2 / WASM</td><td>Desktop Chrome or Edge with hardware acceleration enabled</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="trouble-heading">
+      <h2 id="trouble-heading">Troubleshooting &amp; FAQ</h2>
+      <details class="faq-item">
+        <summary>Why are the newest Season 1 downloads marked Coming Soon?</summary>
+        <p>The updated build adds an agreement gate, privacy controls, new Egyptian loading art, and expanded orchestral audio, bringing the Web PCK from 20.5 MB to roughly 143.9 MB. It remains in validation until legal review, cloud leaderboard deployment, Android release signing, and full hardware tests finish.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I run the game offline without registering for the leaderboard?</summary>
+        <p>Yes. Single-player campaign gameplay works locally. Online leaderboard syncing is optional and currently awaiting live cloud backend deployment.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Why did Windows warn when opening an unsigned preview EXE?</summary>
+        <p>Unsigned Windows indie builds do not carry an EV code-signing certificate yet. Always verify the SHA-256 digest shown on this page before running any extracted archive.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I run the Web Offline ZIP locally?</summary>
+        <p>Browsers block WebAssembly fetches over <code>file://</code>. Extract the ZIP and serve the folder over a local HTTP server such as <code>python -m http.server 8000</code>, then open <code>http://localhost:8000</code>.</p>
+      </details>
     </section>
 
     <footer class="page-foot">
-      Jashuraj Studios &middot; Godot 4.7.2 &middot; GL Compatibility
+      <span>JASHU: Tomb of the Eclipse &middot; Godot 4.7.2 &middot; GL Compatibility</span>
+      <span>
+        <a href="./">Play Browser Preview</a> &middot;
+        <a href="../">All Jashu Raj Games</a> &middot;
+        <a href="https://jashwanth-raj.github.io/">Creator: Jashwanth Raj</a>
+      </span>
     </footer>
   </main>
-
-  <script>
-    fetch('sizes.json').then(r => r.ok ? r.json() : null).then(d => {
-      if (!d) return;
-      if (d.web_gz_mb) document.getElementById('size-web').textContent = `~${d.web_gz_mb} MB gz`;
-      if (d.apk_mb) document.getElementById('size-apk').textContent = `${d.apk_mb} MB APK`;
-      if (d.win_zip_mb) document.getElementById('size-win').textContent = `${d.win_zip_mb} MB ZIP`;
-    }).catch(() => {});
-  </script>
 </body>
 </html>

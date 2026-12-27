@@ -3,7 +3,17 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-		<title>Jashu: Tomb of the Eclipse</title>
+		<title>JASHU: Tomb of the Eclipse — Play Online in Browser</title>
+		<link rel="canonical" href="https://jashuraj.github.io/tomb-of-the-eclipse/">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="JASHU: Tomb of the Eclipse — Play in Browser">
+		<meta property="og:description" content="Play Season 1: The Second Crown online in your browser. 2.5D action-horror treasure hunt built in Godot 4.7 by Jashwanth Raj.">
+		<meta property="og:url" content="https://jashuraj.github.io/tomb-of-the-eclipse/">
+		<meta property="og:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg">
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="JASHU: Tomb of the Eclipse — Play in Browser">
+		<meta name="twitter:description" content="2.5D action-horror Egyptian treasure hunt. Play online or check Windows and Android downloads.">
+		<meta name="twitter:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg">
 		<style>
 html, body, #canvas {
 	margin: 0;
@@ -89,12 +99,76 @@ body {
 	text-align: center;
 	z-index: 1;
 }
+
+.site-dock {
+	position: fixed;
+	top: 8px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 30;
+	display: flex;
+	flex-wrap: nowrap;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 8px;
+	border-radius: 999px;
+	background: rgba(9, 7, 5, 0.72);
+	border: 1px solid rgba(214, 174, 92, 0.45);
+	backdrop-filter: blur(4px);
+	max-width: calc(100vw - 16px);
+	overflow-x: auto;
+}
+.site-dock a {
+	color: #fae096;
+	text-decoration: none;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 11px;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	white-space: nowrap;
+	padding: 4px 10px;
+	border-radius: 999px;
+	transition: background-color 0.16s ease;
+}
+.site-dock a:hover, .site-dock a:focus-visible {
+	background: rgba(214, 174, 92, 0.25);
+	outline: none;
+}
+.site-dock a.cta-dl {
+	background: linear-gradient(135deg, #c8a45d, #9f752e);
+	color: #090705;
+	font-weight: 700;
+}
+.site-dock a.cta-dl:hover, .site-dock a.cta-dl:focus-visible {
+	background: linear-gradient(135deg, #e2bf73, #bb8d3b);
+}
+@media (max-width: 560px) {
+	.site-dock a.hide-sm { display: none; }
+}
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <meta name="description" content="Play JASHU: Tomb of the Eclipse free online in your browser. 2.5D action-horror treasure hunt built in Godot 4.7 by Jashwanth Raj.">
 	</head>
 	<body>
+		<h1 class="sr-only">JASHU: Tomb of the Eclipse</h1>
+		<nav class="site-dock" aria-label="Game navigation">
+			<a href="../">&larr; All Games</a>
+			<a class="cta-dl" href="downloads.html">Windows / Android Downloads</a>
+			<a class="hide-sm" href="downloads.html#requirements">Requirements</a>
+			<a class="hide-sm" href="downloads.html#release-status">Release Status</a>
+		</nav>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
 		</canvas>

@@ -4,8 +4,7 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 	<title>Jashu Raj Games | Play Jashu Raj (The Game) &amp; JASHU: Tomb of the Eclipse</title>
-	<meta name="description" content="Choose a game to play free in your web browser: Jashu Raj (The Game) Case 1 &amp; Chapter 2, or JASHU: Tomb of the Eclipse. Built in Godot 4.7 by Jashwanth Raj.">
-	<meta name="keywords" content="jashu game, jashuraj game, jashwanth game, jashwanth raj game, Jashu Raj The Game, Jashu Tomb of the Eclipse, jashuraj.github.io, Jashwanth Raj, Jashu Raj, Godot web games">
+	<meta name="description" content="Play Jashu Raj (The Game) and JASHU: Tomb of the Eclipse in your web browser, and find preview downloads for Windows and Android. Built in Godot 4.7 by Jashwanth Raj.">
 	<meta name="author" content="Jashwanth Raj">
 	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 	<link rel="canonical" href="https://jashuraj.github.io/">
@@ -255,6 +254,63 @@
 			text-decoration: none;
 		}
 		footer a:hover { color: var(--gold-hi); text-decoration: underline; }
+		.dl-strip {
+			background: rgba(12, 16, 24, 0.90);
+			border: 1px solid var(--border);
+			border-radius: 10px;
+			padding: 18px 22px;
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			justify-content: space-between;
+			gap: 14px;
+			box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+		}
+		.dl-strip-head h2 {
+			font-family: Georgia, "Times New Roman", serif;
+			font-size: 18px;
+			letter-spacing: 0.05em;
+			color: var(--gold-hi);
+		}
+		.dl-strip-head p {
+			font-size: 13px;
+			color: var(--muted);
+			margin-top: 2px;
+		}
+		.dl-links {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px;
+		}
+		.dl-pill {
+			display: inline-flex;
+			align-items: center;
+			min-height: 38px;
+			padding: 0 14px;
+			border-radius: 6px;
+			font-size: 12px;
+			font-weight: 700;
+			letter-spacing: 0.08em;
+			text-transform: uppercase;
+			text-decoration: none;
+			color: var(--gold-hi);
+			background: rgba(200, 164, 93, 0.14);
+			border: 1px solid rgba(200, 164, 93, 0.55);
+			transition: background-color 0.18s ease, border-color 0.18s ease;
+		}
+		.dl-pill:hover, .dl-pill:focus-visible {
+			background: rgba(200, 164, 93, 0.28);
+			border-color: var(--gold-hi);
+			outline: none;
+		}
+		.dl-pill.primary {
+			background: linear-gradient(135deg, #c8a45d, #a57d34);
+			color: #0b0e14;
+			border-color: #f0d285;
+		}
+		.dl-pill.primary:hover, .dl-pill.primary:focus-visible {
+			background: linear-gradient(135deg, #e0bd72, #be923f);
+		}
 		@media (max-width: 820px) {
 			.wrap { padding: 24px 14px 20px; justify-content: flex-start; }
 			.grid { grid-template-columns: 1fr; gap: 18px; }
@@ -300,6 +356,20 @@
 					</div>
 				</div>
 			</a>
+		</section>
+
+		<section class="dl-strip" aria-labelledby="tomb-dl-heading">
+			<div class="dl-strip-head">
+				<h2 id="tomb-dl-heading">JASHU: TOMB OF THE ECLIPSE &mdash; Downloads</h2>
+				<p>Season 1: The Second Crown &middot; Play the browser preview or inspect platform packages and checksums.</p>
+			</div>
+			<div class="dl-links">
+				<a class="dl-pill primary" href="tomb-of-the-eclipse/">Play in Browser</a>
+				<a class="dl-pill" href="tomb-of-the-eclipse/downloads.html#windows">Windows x64</a>
+				<a class="dl-pill" href="tomb-of-the-eclipse/downloads.html#android">Android APK</a>
+				<a class="dl-pill" href="tomb-of-the-eclipse/downloads.html#web-zip">Web ZIP</a>
+				<a class="dl-pill" href="tomb-of-the-eclipse/downloads.html">All Download Details</a>
+			</div>
 		</section>
 
 		<footer>
