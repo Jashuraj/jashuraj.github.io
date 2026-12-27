@@ -4,23 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>JASHU: Tomb of the Eclipse Download — Web, Windows &amp; Android</title>
-  <meta name="description" content="JASHU: Tomb of the Eclipse Season 1 downloads. Play the browser preview, check Windows x64 and Android APK status, SHA-256 checksums, requirements, and FAQ.">
+  <meta name="description" content="Play JASHU: Tomb of the Eclipse Season 1 in your browser or download preview builds for Windows PC and Android. Setup guide, controls, and requirements.">
   <meta name="author" content="Jashwanth Raj">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html">
   <link rel="icon" type="image/png" href="index.icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jashu Raj Games">
-  <meta property="og:title" content="JASHU: Tomb of the Eclipse — Downloads &amp; Release Status">
-  <meta property="og:description" content="Official downloads page for Season 1: The Second Crown. Browser preview, Windows x64 ZIP, Android APK status, checksums, and setup instructions.">
+  <meta property="og:title" content="JASHU: Tomb of the Eclipse — Downloads">
+  <meta property="og:description" content="Play in browser or download preview builds for Windows PC and Android.">
   <meta property="og:url" content="https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html">
   <meta property="og:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="720">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@J45HUR4J">
-  <meta name="twitter:title" content="JASHU: Tomb of the Eclipse — Downloads &amp; Release Status">
-  <meta name="twitter:description" content="Browser preview, Windows x64 ZIP, Android APK status, requirements, and SHA-256 checksums.">
+  <meta name="twitter:title" content="JASHU: Tomb of the Eclipse — Downloads">
+  <meta name="twitter:description" content="Play online or download preview builds for Windows PC and Android.">
   <meta name="twitter:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg">
   <script type="application/ld+json">
   {
@@ -29,24 +29,9 @@
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Jashu Raj Games",
-            "item": "https://jashuraj.github.io/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "JASHU: Tomb of the Eclipse",
-            "item": "https://jashuraj.github.io/tomb-of-the-eclipse/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Downloads",
-            "item": "https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html"
-          }
+          { "@type": "ListItem", "position": 1, "name": "Jashu Raj Games", "item": "https://jashuraj.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "JASHU: Tomb of the Eclipse", "item": "https://jashuraj.github.io/tomb-of-the-eclipse/" },
+          { "@type": "ListItem", "position": 3, "name": "Downloads", "item": "https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html" }
         ]
       },
       {
@@ -84,7 +69,6 @@
       --gold-hi: #fad670;
       --teal: #3ed6c9;
       --amber: #f0a848;
-      --crimson: #e06a5c;
       --text: #f5ecda;
       --muted: #b7ad9a;
       --radius: 12px;
@@ -106,6 +90,7 @@
       line-height: 1.55;
       padding: clamp(0.9rem, 2.5vw, 2.2rem);
     }
+
     .frieze {
       height: 6px;
       border-top: 1px solid rgba(250, 214, 112, 0.72);
@@ -131,15 +116,10 @@
       height: 1px;
       background: linear-gradient(90deg, transparent, rgba(250, 214, 112, 0.75));
     }
-    .crest-divider::after {
-      background: linear-gradient(270deg, transparent, rgba(250, 214, 112, 0.75));
-    }
+    .crest-divider::after { background: linear-gradient(270deg, transparent, rgba(250, 214, 112, 0.75)); }
 
     a { color: var(--gold-hi); }
-    a:focus-visible, summary:focus-visible, button:focus-visible {
-      outline: 2px solid var(--teal);
-      outline-offset: 2px;
-    }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
 
     .shell {
       max-inline-size: 1120px;
@@ -187,12 +167,12 @@
       width: 100%;
       height: clamp(220px, 34vw, 410px);
       object-fit: cover;
-      object-position: center 32%;
+      object-position: center 26%;
     }
     .hero-scrim {
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(8, 6, 4, 0.96) 0%, rgba(8, 6, 4, 0.62) 48%, rgba(8, 6, 4, 0.14) 100%);
+      background: linear-gradient(to top, rgba(8, 6, 4, 0.96) 0%, rgba(8, 6, 4, 0.56) 44%, rgba(8, 6, 4, 0.12) 100%);
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
@@ -217,21 +197,10 @@
     }
     .tagline {
       margin: 0;
-      max-inline-size: 64ch;
+      max-inline-size: 62ch;
       color: #dfd5c2;
       font-size: clamp(0.92rem, 0.88rem + 0.25vw, 1.05rem);
     }
-
-    .status-banner {
-      background: rgba(34, 21, 14, 0.92);
-      border: 1.5px solid rgba(240, 168, 72, 0.58);
-      border-radius: var(--radius);
-      padding: 1rem 1.25rem;
-      display: grid;
-      gap: 0.35rem;
-    }
-    .status-banner strong { color: var(--amber); letter-spacing: 0.04em; }
-    .status-banner p { margin: 0; font-size: 0.92rem; color: #e4dac6; }
 
     .grid {
       display: grid;
@@ -252,10 +221,7 @@
       box-shadow: inset 0 1px 0 rgba(250, 214, 112, 0.18), 0 14px 36px rgba(0, 0, 0, 0.55);
       transition: border-color 160ms ease, background-color 160ms ease;
     }
-    article.card:hover {
-      background: var(--surface-alt);
-      border-color: var(--border-hi);
-    }
+    article.card:hover { background: var(--surface-alt); border-color: var(--border-hi); }
     article.card header {
       display: flex;
       justify-content: space-between;
@@ -280,11 +246,6 @@
       color: var(--teal);
       white-space: nowrap;
     }
-    .badge.pending {
-      color: var(--amber);
-      border-color: rgba(240, 168, 72, 0.58);
-      background: rgba(240, 168, 72, 0.10);
-    }
     .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
     .meta-list {
       margin: 0.7rem 0 0;
@@ -292,21 +253,22 @@
       list-style: none;
       display: grid;
       gap: 0.28rem;
-      font-size: 0.83rem;
+      font-size: 0.84rem;
       color: #d7ccb6;
     }
-    .meta-list code, .hash {
+    details.chk { margin-top: 0.5rem; font-size: 0.78rem; color: var(--muted); }
+    details.chk summary { cursor: pointer; color: var(--gold); }
+    .hash {
+      display: block;
+      margin-top: 0.25rem;
       font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       color: #e8c97a;
       word-break: break-all;
     }
 
-    .cta-stack {
-      display: grid;
-      gap: 0.5rem;
-    }
-    a.cta, span.cta-disabled {
+    .cta-stack { display: grid; gap: 0.5rem; }
+    a.cta {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -319,28 +281,11 @@
       text-transform: uppercase;
       text-decoration: none;
       text-align: center;
-    }
-    a.cta {
       border: 1.5px solid var(--border-hi);
       background: linear-gradient(135deg, #c8a45d, #9b7028);
       color: #0b0805;
     }
     a.cta:hover { background: linear-gradient(135deg, #e6c373, #bb8c38); }
-    a.cta.secondary {
-      background: rgba(212, 169, 77, 0.12);
-      color: var(--gold-hi);
-      border-color: var(--border);
-      font-size: 0.79rem;
-      min-height: 38px;
-    }
-    a.cta.secondary:hover { background: rgba(212, 169, 77, 0.24); border-color: var(--border-hi); }
-    span.cta-disabled {
-      border: 1px dashed rgba(240, 168, 72, 0.55);
-      background: rgba(240, 168, 72, 0.08);
-      color: var(--amber);
-      cursor: not-allowed;
-      font-size: 0.8rem;
-    }
 
     section.panel {
       background: var(--surface);
@@ -366,11 +311,7 @@
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
       gap: 1rem;
     }
-    table.req {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.88rem;
-    }
+    table.req { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
     table.req th, table.req td {
       text-align: left;
       padding: 0.5rem 0.65rem;
@@ -385,12 +326,7 @@
       padding: 0.7rem 0.95rem;
       background: rgba(24, 19, 14, 0.65);
     }
-    details.faq-item summary {
-      cursor: pointer;
-      font-weight: 700;
-      color: #f4e6c7;
-      font-size: 0.95rem;
-    }
+    details.faq-item summary { cursor: pointer; font-weight: 700; color: #f4e6c7; font-size: 0.95rem; }
     details.faq-item p { margin: 0.5rem 0 0; color: var(--muted); }
 
     footer.page-foot {
@@ -433,162 +369,161 @@
       <div class="hero-scrim">
         <p class="eyebrow">Season 1 &middot; The Second Crown</p>
         <h1>JASHU: Tomb of the Eclipse Downloads</h1>
-        <p class="tagline">A 2.5D action-adventure and action-horror treasure hunt created by Jashwanth Raj in Godot 4.7.2. Play the hosted browser preview or inspect platform release status, checksums, and setup guides.</p>
+        <p class="tagline">A 2.5D action-adventure and action-horror treasure hunt created by Jashwanth Raj. Play directly in your browser or download preview builds for Windows and Android.</p>
       </div>
     </header>
+
     <div class="crest-divider" aria-hidden="true">
       <svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2L15.2 9.2L22 12L15.2 14.8L12 22L8.8 14.8L2 12L8.8 9.2Z" fill="#fad670" stroke="#4b310b" stroke-width="1.2"/></svg>
-      <span>Platform Releases</span>
+      <span>Play &amp; Download</span>
       <svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2L15.2 9.2L22 12L15.2 14.8L12 22L8.8 14.8L2 12L8.8 9.2Z" fill="#fad670" stroke="#4b310b" stroke-width="1.2"/></svg>
     </div>
-
-    <aside id="release-status" class="status-banner" role="note" aria-label="Current release status">
-      <strong>Release Status: PUBLIC RELEASE VALIDATION PENDING</strong>
-      <p>The next Season 1 build is held in validation pending publisher contact details, legal review, production cloud leaderboard setup, signed Android release keystore testing, clean-machine Windows QA, and final audio checks. Older December 26, 2026 preview files remain available below clearly labeled as legacy previews so you know their exact build date and SHA-256 digest.</p>
-    </aside>
 
     <section class="grid" aria-label="Platform downloads">
       <article class="card" id="web">
         <header>
           <h2>Play in Browser</h2>
-          <span class="badge">Live Dec 26 Preview</span>
+          <span class="badge">HTML5</span>
         </header>
         <div>
-          <p>Launch the single-threaded GL Compatibility WebAssembly build directly in desktop or mobile browsers with no installation.</p>
+          <p>Launch instantly in desktop or mobile browsers with zero installation required.</p>
           <ul class="meta-list">
-            <li><strong>Build date:</strong> 2026-12-26 (earlier preview)</li>
-            <li><strong>Engine:</strong> Godot 4.7.2 (GL Compatibility)</li>
-            <li><strong>Data size:</strong> ~26.1 MB gzipped (older PCK: 20.5 MB)</li>
+            <li><strong>Platform:</strong> Web Browser</li>
+            <li><strong>Edition:</strong> Season 1 Preview</li>
           </ul>
         </div>
         <div class="cta-stack">
-          <a class="cta" href="index.html">Play Browser Preview</a>
+          <a class="cta" href="index.html">Play Now</a>
         </div>
       </article>
 
       <article class="card" id="windows">
         <header>
-          <h2>Windows x64</h2>
-          <span class="badge pending">Validation Pending</span>
+          <h2>Windows PC</h2>
+          <span class="badge">WIN64 ZIP</span>
         </header>
         <div>
-          <p>Full desktop ZIP archive containing <code>JashuTombOfTheEclipse.exe</code> and required PCK data. Extract all files before running.</p>
+          <p>Extract the full ZIP folder and launch <code>JashuTombOfTheEclipse.exe</code> to play offline on Windows.</p>
           <ul class="meta-list">
-            <li><strong>Latest Season 1:</strong> Clean-machine QA pending</li>
-            <li><strong>Signature:</strong> Unsigned (SmartScreen prompt expected)</li>
-            <li><strong>Prev. preview:</strong> 52.5 MB ZIP (2026-12-26)</li>
-            <li><strong>SHA-256:</strong> <span class="hash">fca0ea960bd0bbf18f42f4d2f2c16e70027c5e90f57e1066c2cbe9df90e736c0</span></li>
+            <li><strong>Size:</strong> 52.5 MB ZIP</li>
+            <li><strong>Platform:</strong> Windows 10/11 (64-bit)</li>
           </ul>
+          <details class="chk">
+            <summary>Verify checksum (SHA-256)</summary>
+            <span class="hash">fca0ea960bd0bbf18f42f4d2f2c16e70027c5e90f57e1066c2cbe9df90e736c0</span>
+          </details>
         </div>
         <div class="cta-stack">
-          <span class="cta-disabled" aria-disabled="true">New Release: Coming Soon</span>
-          <a class="cta secondary" href="downloads/JashuTombOfTheEclipse-win64.zip" download>Previous Dec 26 Preview ZIP</a>
+          <a class="cta" href="downloads/JashuTombOfTheEclipse-win64.zip" download>Download Windows ZIP</a>
         </div>
       </article>
 
       <article class="card" id="android">
         <header>
           <h2>Android APK</h2>
-          <span class="badge pending">Signing Pending</span>
+          <span class="badge">ARM64</span>
         </header>
         <div>
-          <p>arm64-v8a Android build with built-in editable touch HUD and DPAD layout controls for phones and tablets.</p>
+          <p>Direct Android package with built-in editable DPAD and touch controls for phones and tablets.</p>
           <ul class="meta-list">
-            <li><strong>Latest Season 1:</strong> Release keystore &amp; device QA pending</li>
-            <li><strong>Prev. preview:</strong> 43.7 MB APK (2026-12-26, unverified legacy build)</li>
-            <li><strong>SHA-256:</strong> <span class="hash">fa3fc2ebf97760a401b920cc2ad5948fcb23a6673ab392a01a4c70ca5ee1f037</span></li>
+            <li><strong>Size:</strong> 43.7 MB APK</li>
+            <li><strong>Platform:</strong> Android 9+ (arm64-v8a)</li>
           </ul>
+          <details class="chk">
+            <summary>Verify checksum (SHA-256)</summary>
+            <span class="hash">fa3fc2ebf97760a401b920cc2ad5948fcb23a6673ab392a01a4c70ca5ee1f037</span>
+          </details>
         </div>
         <div class="cta-stack">
-          <span class="cta-disabled" aria-disabled="true">Signed Release: Coming Soon</span>
-          <a class="cta secondary" href="downloads/JashuTombOfTheEclipse.apk" download>Previous Dec 26 Preview APK</a>
+          <a class="cta" href="downloads/JashuTombOfTheEclipse.apk" download>Download Android APK</a>
         </div>
       </article>
 
       <article class="card" id="web-zip">
         <header>
           <h2>Web Offline ZIP</h2>
-          <span class="badge pending">Validation Pending</span>
+          <span class="badge">26.2 MB ZIP</span>
         </header>
         <div>
-          <p>Complete offline HTML5 bundle containing <code>index.html</code>, JS loader, WASM, PCK, and audio worklets for local HTTP hosting.</p>
+          <p>Complete offline browser bundle for hosting or running locally on your computer.</p>
           <ul class="meta-list">
-            <li><strong>Latest Season 1:</strong> Browser matrix QA pending</li>
-            <li><strong>Prev. preview:</strong> 26.2 MB ZIP (2026-12-26)</li>
-            <li><strong>SHA-256:</strong> <span class="hash">4708507873f7306aafe18a89c474855173dcb6f2f272eda1b10df8b8bbbc852c</span></li>
+            <li><strong>Size:</strong> 26.2 MB ZIP</li>
+            <li><strong>Updated:</strong> Dec 26, 2026 preview</li>
           </ul>
+          <details class="chk">
+            <summary>Verify checksum (SHA-256)</summary>
+            <span class="hash">4708507873f7306aafe18a89c474855173dcb6f2f272eda1b10df8b8bbbc852c</span>
+          </details>
         </div>
         <div class="cta-stack">
-          <span class="cta-disabled" aria-disabled="true">New Package: Coming Soon</span>
-          <a class="cta secondary" href="downloads/JashuTombOfTheEclipse-web.zip" download>Previous Dec 26 Preview ZIP</a>
+          <a class="cta" href="downloads/JashuTombOfTheEclipse-web.zip" download>Download Web ZIP</a>
         </div>
       </article>
     </section>
 
     <section class="panel" aria-labelledby="install-heading">
-      <h2 id="install-heading">Installation &amp; Editable Touch Controls</h2>
+      <h2 id="install-heading">Installation &amp; Editable Controls</h2>
       <div class="two-col">
         <div>
           <h3>Windows PC</h3>
           <ol>
-            <li>Download the ZIP package and verify its SHA-256 hash using PowerShell <code>Get-FileHash</code>.</li>
-            <li>Extract all files into one folder. Keep the <code>.exe</code> and <code>.pck</code> files side by side.</li>
-            <li>Launch <code>JashuTombOfTheEclipse.exe</code>. Unsigned builds trigger Windows SmartScreen warnings.</li>
+            <li>Download the ZIP archive and extract all files into one folder.</li>
+            <li>Keep the executable and data files together in the same folder.</li>
+            <li>Double-click <code>JashuTombOfTheEclipse.exe</code> to start playing.</li>
           </ol>
         </div>
         <div>
           <h3>Android &amp; Mobile Controls</h3>
           <ol>
-            <li>Install only builds whose SHA-256 hash matches the published checksum.</li>
+            <li>Install the APK on an Android 9+ arm64 phone or tablet.</li>
             <li>Open <strong>Settings</strong> or <strong>Pause</strong> and tap <strong>EDIT TOUCH HUD &amp; DPAD</strong>.</li>
-            <li>Drag controls, adjust size (0.60x to 1.60x) and opacity (25% to 100%), then tap <strong>SAVE LAYOUT</strong>.</li>
+            <li>Drag buttons, adjust size and opacity, and tap <strong>SAVE LAYOUT</strong>.</li>
           </ol>
         </div>
       </div>
     </section>
 
     <section id="requirements" class="panel" aria-labelledby="req-heading">
-      <h2 id="req-heading">Estimated System Requirements</h2>
-      <p>Estimates below reflect the Godot 4.7.2 GL Compatibility build. Final specifications will be updated after clean-machine and device testing.</p>
+      <h2 id="req-heading">System Requirements</h2>
       <div class="table-wrap">
-      <table class="req">
-        <thead>
-          <tr><th>Platform</th><th>Minimum (Estimated)</th><th>Recommended (Estimated)</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Windows</td><td>Windows 10 64-bit, dual-core CPU, 4 GB RAM, OpenGL 3.3 GPU</td><td>Windows 10/11 64-bit, quad-core CPU, 8 GB RAM, dedicated GPU</td></tr>
-          <tr><td>Android</td><td>Android 9+ (arm64-v8a), 3 GB RAM, OpenGL ES 3.0</td><td>Android 11+ (arm64-v8a), 6 GB+ RAM</td></tr>
-          <tr><td>Web Browser</td><td>Current Chrome, Edge, or Firefox with WebGL 2 / WASM</td><td>Desktop Chrome or Edge with hardware acceleration enabled</td></tr>
-        </tbody>
-      </table>
+        <table class="req">
+          <thead>
+            <tr><th>Platform</th><th>Minimum</th><th>Recommended</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Windows</td><td>Windows 10 64-bit, dual-core CPU, 4 GB RAM</td><td>Windows 10/11 64-bit, quad-core CPU, 8 GB RAM</td></tr>
+            <tr><td>Android</td><td>Android 9+ (arm64-v8a), 3 GB RAM</td><td>Android 11+ (arm64-v8a), 6 GB+ RAM</td></tr>
+            <tr><td>Web Browser</td><td>Chrome, Edge, or Firefox with WebGL 2</td><td>Desktop Chrome or Edge with hardware acceleration</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
     <section class="panel" aria-labelledby="trouble-heading">
-      <h2 id="trouble-heading">Troubleshooting &amp; FAQ</h2>
+      <h2 id="trouble-heading">FAQ</h2>
       <details class="faq-item">
-        <summary>Why are the newest Season 1 downloads marked Coming Soon?</summary>
-        <p>The updated build adds an agreement gate, privacy controls, new Egyptian loading art, and expanded orchestral audio, bringing the Web PCK from 20.5 MB to roughly 143.9 MB. It remains in validation until legal review, cloud leaderboard deployment, Android release signing, and full hardware tests finish.</p>
+        <summary>Can I play without downloading anything?</summary>
+        <p>Yes. Click <strong>Play Now</strong> on the Web Browser card to start playing immediately in your browser.</p>
       </details>
       <details class="faq-item">
-        <summary>Can I run the game offline without registering for the leaderboard?</summary>
-        <p>Yes. Single-player campaign gameplay works locally. Online leaderboard syncing is optional and currently awaiting live cloud backend deployment.</p>
+        <summary>Can I customize the mobile controls?</summary>
+        <p>Yes. Open Settings or Pause and select <strong>Edit Touch HUD &amp; DPAD</strong> to move, resize, and adjust opacity for every button.</p>
       </details>
       <details class="faq-item">
-        <summary>Why did Windows warn when opening an unsigned preview EXE?</summary>
-        <p>Unsigned Windows indie builds do not carry an EV code-signing certificate yet. Always verify the SHA-256 digest shown on this page before running any extracted archive.</p>
+        <summary>Can I play offline?</summary>
+        <p>Yes. Both the Windows PC ZIP and Android APK run offline once installed.</p>
       </details>
       <details class="faq-item">
-        <summary>How do I run the Web Offline ZIP locally?</summary>
-        <p>Browsers block WebAssembly fetches over <code>file://</code>. Extract the ZIP and serve the folder over a local HTTP server such as <code>python -m http.server 8000</code>, then open <code>http://localhost:8000</code>.</p>
+        <summary>How do I run the Web Offline ZIP?</summary>
+        <p>Extract the ZIP and serve it over a local web server before opening in your browser.</p>
       </details>
     </section>
 
     <div class="frieze" aria-hidden="true"></div>
     <footer class="page-foot">
-      <span>JASHU: Tomb of the Eclipse &middot; Godot 4.7.2 &middot; GL Compatibility</span>
+      <span>JASHU: Tomb of the Eclipse &middot; Season 1</span>
       <span>
-        <a href="./">Play Browser Preview</a> &middot;
+        <a href="./">Play in Browser</a> &middot;
         <a href="../">All Jashu Raj Games</a> &middot;
         <a href="https://jashwanth-raj.github.io/">Creator: Jashwanth Raj</a>
       </span>
