@@ -3,25 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>JASHU: Tomb of the Eclipse Download — Web, Windows &amp; Android</title>
-  <meta name="description" content="Play JASHU: Tomb of the Eclipse Season 1 in your browser or download preview builds for Windows PC and Android. Setup guide, controls, and requirements.">
+  <title>JASHU: Tomb of the Eclipse v0.0.1 — Web, Windows &amp; Android Downloads</title>
+  <meta name="description" content="Play JASHU: Tomb of the Eclipse v0.0.1 preview in your browser and inspect verified checksums, build status, requirements, and legacy preview archives.">
   <meta name="author" content="Jashwanth Raj">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html">
   <link rel="icon" type="image/png" href="index.icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jashu Raj Games">
-  <meta property="og:title" content="JASHU: Tomb of the Eclipse — Downloads">
-  <meta property="og:description" content="Play in browser or download preview builds for Windows PC and Android.">
+  <meta property="og:title" content="JASHU: Tomb of the Eclipse v0.0.1 — Downloads">
+  <meta property="og:description" content="Play the latest v0.0.1 browser preview and check Windows and Android package status and SHA-256 checksums.">
   <meta property="og:url" content="https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html">
-  <meta property="og:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg">
+  <meta property="og:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/splash.webp">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="720">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@J45HUR4J">
-  <meta name="twitter:title" content="JASHU: Tomb of the Eclipse — Downloads">
-  <meta name="twitter:description" content="Play online or download preview builds for Windows PC and Android.">
-  <meta name="twitter:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg">
+  <meta name="twitter:title" content="JASHU: Tomb of the Eclipse v0.0.1 — Downloads">
+  <meta name="twitter:description" content="Latest v0.0.1 preview build status, checksums, and instant browser play.">
+  <meta name="twitter:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/splash.webp">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -29,9 +29,8 @@
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Jashu Raj Games", "item": "https://jashuraj.github.io/" },
-          { "@type": "ListItem", "position": 2, "name": "JASHU: Tomb of the Eclipse", "item": "https://jashuraj.github.io/tomb-of-the-eclipse/" },
-          { "@type": "ListItem", "position": 3, "name": "Downloads", "item": "https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html" }
+          { "@type": "ListItem", "position": 1, "name": "Jashu Raj Games", "item": "https://jashuraj.github.io/tomb-of-the-eclipse/" },
+          { "@type": "ListItem", "position": 2, "name": "Downloads", "item": "https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html" }
         ]
       },
       {
@@ -39,11 +38,12 @@
         "@id": "https://jashuraj.github.io/tomb-of-the-eclipse/#game",
         "name": "JASHU: TOMB OF THE ECLIPSE",
         "alternateName": "The Second Crown — Season 1",
+        "softwareVersion": "0.0.1-preview",
         "url": "https://jashuraj.github.io/tomb-of-the-eclipse/",
         "downloadUrl": "https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html",
         "genre": ["Action", "Adventure", "Horror"],
         "gamePlatform": ["Web Browser", "Android", "Windows"],
-        "image": "https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg",
+        "image": "https://jashuraj.github.io/tomb-of-the-eclipse/splash.webp",
         "author": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"},
         "creator": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"},
         "inLanguage": "en"
@@ -197,10 +197,20 @@
     }
     .tagline {
       margin: 0;
-      max-inline-size: 62ch;
+      max-inline-size: 66ch;
       color: #dfd5c2;
       font-size: clamp(0.92rem, 0.88rem + 0.25vw, 1.05rem);
     }
+
+    .status-banner {
+      background: rgba(240, 168, 72, 0.10);
+      border: 1px solid rgba(240, 168, 72, 0.55);
+      border-radius: var(--radius);
+      padding: 0.95rem 1.2rem;
+      font-size: 0.9rem;
+      color: #f6e6c4;
+    }
+    .status-banner strong { color: var(--gold-hi); }
 
     .grid {
       display: grid;
@@ -246,6 +256,7 @@
       color: var(--teal);
       white-space: nowrap;
     }
+    .badge.pending { color: var(--amber); border-color: rgba(240, 168, 72, 0.55); }
     .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
     .meta-list {
       margin: 0.7rem 0 0;
@@ -268,7 +279,7 @@
     }
 
     .cta-stack { display: grid; gap: 0.5rem; }
-    a.cta {
+    a.cta, span.cta-disabled {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -276,7 +287,7 @@
       padding: 0.55rem 1rem;
       border-radius: 8px;
       font-weight: 700;
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       letter-spacing: 0.06em;
       text-transform: uppercase;
       text-decoration: none;
@@ -286,6 +297,18 @@
       color: #0b0805;
     }
     a.cta:hover { background: linear-gradient(135deg, #e6c373, #bb8c38); }
+    a.cta.legacy {
+      background: rgba(212, 169, 77, 0.09);
+      border-color: rgba(212, 169, 77, 0.42);
+      color: #e8d9b8;
+      font-size: 0.76rem;
+    }
+    a.cta.legacy:hover { background: rgba(212, 169, 77, 0.20); }
+    span.cta-disabled {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(240, 168, 72, 0.45);
+      color: var(--amber);
+    }
 
     section.panel {
       background: var(--surface);
@@ -356,26 +379,29 @@
   <main class="shell">
     <nav class="crumbs" aria-label="Breadcrumb">
       <ol>
-        <li><a href="../">Jashu Raj Games</a></li>
         <li><a href="./">JASHU: Tomb of the Eclipse</a></li>
         <li aria-current="page">Downloads</li>
       </ol>
-      <a href="../">&larr; Back to All Games</a>
+      <a href="../the-game/">Play Jashu Raj: The First Adventure &rarr;</a>
     </nav>
 
     <div class="frieze" aria-hidden="true"></div>
     <header class="hero">
       <img src="splash.webp" alt="JASHU: Tomb of the Eclipse key art featuring Egyptian ruins and solar eclipse" width="1280" height="720" fetchpriority="high">
       <div class="hero-scrim">
-        <p class="eyebrow">Season 1 &middot; The Second Crown</p>
+        <p class="eyebrow">Season 1 &middot; The Second Crown &middot; v0.0.1-preview</p>
         <h1>JASHU: Tomb of the Eclipse Downloads</h1>
-        <p class="tagline">A 2.5D action-adventure and action-horror treasure hunt created by Jashwanth Raj. Play directly in your browser or download preview builds for Windows and Android.</p>
+        <p class="tagline">2.5D action-adventure treasure hunt by Jashwanth Raj. Built from commit <code>e9ae46c</code> in Godot 4.7.2.</p>
       </div>
     </header>
 
+    <div class="status-banner" role="note">
+      <strong>Preview Status:</strong> The <strong>v0.0.1-preview</strong> browser edition is live now. Completing Season 1 points players to <a href="../the-game/">Jashu Raj: The First Adventure</a>. Earlier Dec 26, 2026 packages below remain labeled as legacy previews while external release hosting and Android release signing are completed.
+    </div>
+
     <div class="crest-divider" aria-hidden="true">
       <svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2L15.2 9.2L22 12L15.2 14.8L12 22L8.8 14.8L2 12L8.8 9.2Z" fill="#fad670" stroke="#4b310b" stroke-width="1.2"/></svg>
-      <span>Play &amp; Download</span>
+      <span>v0.0.1 Preview &amp; Packages</span>
       <svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2L15.2 9.2L22 12L15.2 14.8L12 22L8.8 14.8L2 12L8.8 9.2Z" fill="#fad670" stroke="#4b310b" stroke-width="1.2"/></svg>
     </div>
 
@@ -383,102 +409,111 @@
       <article class="card" id="web">
         <header>
           <h2>Play in Browser</h2>
-          <span class="badge">HTML5</span>
+          <span class="badge">LIVE v0.0.1</span>
         </header>
         <div>
-          <p>Launch instantly in desktop or mobile browsers with zero installation required.</p>
+          <p>Latest Season 1 browser build with Egyptian loading screen, Medium default profile, and user-gesture Fullscreen toggle.</p>
           <ul class="meta-list">
-            <li><strong>Platform:</strong> Web Browser</li>
-            <li><strong>Edition:</strong> Season 1 Preview</li>
+            <li><strong>Build Commit:</strong> <code>e9ae46ca24df</code></li>
+            <li><strong>Data Pack:</strong> 91.9 MiB (96,408,516 B)</li>
+            <li><strong>WASM Engine:</strong> 37.7 MiB (39,514,754 B)</li>
           </ul>
+          <details class="chk">
+            <summary>Verify index.pck SHA-256</summary>
+            <span class="hash">016bc2ea15722e246670ae6aa058e6d3baf5592eca118e5f26d5c6b5178017b1</span>
+          </details>
         </div>
         <div class="cta-stack">
-          <a class="cta" href="index.html">Play Now</a>
+          <a class="cta" href="index.html">Play v0.0.1 Now</a>
         </div>
       </article>
 
       <article class="card" id="windows">
         <header>
-          <h2>Windows PC</h2>
-          <span class="badge">WIN64 ZIP</span>
+          <h2>Windows PC (x64)</h2>
+          <span class="badge pending">Upload Pending</span>
         </header>
         <div>
-          <p>Extract the full ZIP folder and launch <code>JashuTombOfTheEclipse.exe</code> to play offline on Windows.</p>
+          <p>v0.0.1 Win64 package built and tested locally in fullscreen (522.6 MB peak RAM). Exceeds GitHub 100 MiB static limit, awaiting release host upload.</p>
           <ul class="meta-list">
-            <li><strong>Size:</strong> 52.5 MB ZIP</li>
-            <li><strong>Platform:</strong> Windows 10/11 (64-bit)</li>
+            <li><strong>v0.0.1 ZIP:</strong> 168.3 MiB (176,473,740 B)</li>
+            <li><strong>Contents:</strong> EXE + PCK + README (Unsigned)</li>
+            <li><strong>Build Commit:</strong> <code>e9ae46ca24df</code></li>
           </ul>
           <details class="chk">
-            <summary>Verify checksum (SHA-256)</summary>
-            <span class="hash">fca0ea960bd0bbf18f42f4d2f2c16e70027c5e90f57e1066c2cbe9df90e736c0</span>
+            <summary>Verify v0.0.1 ZIP SHA-256</summary>
+            <span class="hash">57b77ceaa6b3ceecc6713dd261aec730161cb7f026fd8a4f2aae714901195395</span>
           </details>
         </div>
         <div class="cta-stack">
-          <a class="cta" href="downloads/JashuTombOfTheEclipse-win64.zip" download>Download Windows ZIP</a>
+          <span class="cta-disabled">v0.0.1 Upload Pending</span>
+          <a class="cta legacy" href="downloads/JashuTombOfTheEclipse-win64.zip" download>Legacy Dec 26 Preview (52.5 MB)</a>
         </div>
       </article>
 
       <article class="card" id="android">
         <header>
           <h2>Android APK</h2>
-          <span class="badge">ARM64</span>
+          <span class="badge pending">Signing Pending</span>
         </header>
         <div>
-          <p>Direct Android package with built-in editable DPAD and touch controls for phones and tablets.</p>
+          <p>v0.0.1 arm64 APK with immersive fullscreen and adaptive graphics awaits the creator release signing keystore.</p>
           <ul class="meta-list">
-            <li><strong>Size:</strong> 43.7 MB APK</li>
-            <li><strong>Platform:</strong> Android 9+ (arm64-v8a)</li>
+            <li><strong>Target:</strong> Android 9+ (arm64-v8a)</li>
+            <li><strong>Status:</strong> Release keystore required</li>
+            <li><strong>Controls:</strong> Editable Touch HUD &amp; DPAD</li>
           </ul>
           <details class="chk">
-            <summary>Verify checksum (SHA-256)</summary>
+            <summary>Legacy Dec 26 APK SHA-256</summary>
             <span class="hash">fa3fc2ebf97760a401b920cc2ad5948fcb23a6673ab392a01a4c70ca5ee1f037</span>
           </details>
         </div>
         <div class="cta-stack">
-          <a class="cta" href="downloads/JashuTombOfTheEclipse.apk" download>Download Android APK</a>
+          <span class="cta-disabled">v0.0.1 Signing Pending</span>
+          <a class="cta legacy" href="downloads/JashuTombOfTheEclipse.apk" download>Legacy Dec 26 Preview (43.7 MB)</a>
         </div>
       </article>
 
       <article class="card" id="web-zip">
         <header>
           <h2>Web Offline ZIP</h2>
-          <span class="badge">26.2 MB ZIP</span>
+          <span class="badge pending">Upload Pending</span>
         </header>
         <div>
-          <p>Complete offline browser bundle for hosting or running locally on your computer.</p>
+          <p>Self-contained v0.0.1 Web bundle awaiting external release upload. Use Play v0.0.1 Now for the live hosted edition.</p>
           <ul class="meta-list">
-            <li><strong>Size:</strong> 26.2 MB ZIP</li>
-            <li><strong>Updated:</strong> Dec 26, 2026 preview</li>
+            <li><strong>v0.0.1 ZIP:</strong> 98.9 MiB (103,669,251 B)</li>
+            <li><strong>Build Commit:</strong> <code>e9ae46ca24df</code></li>
           </ul>
           <details class="chk">
-            <summary>Verify checksum (SHA-256)</summary>
-            <span class="hash">4708507873f7306aafe18a89c474855173dcb6f2f272eda1b10df8b8bbbc852c</span>
+            <summary>Verify v0.0.1 Web ZIP SHA-256</summary>
+            <span class="hash">dce0ce804e514c434bea8e1047683de5eb71c86b9e8a989d71436e1324410ad4</span>
           </details>
         </div>
         <div class="cta-stack">
-          <a class="cta" href="downloads/JashuTombOfTheEclipse-web.zip" download>Download Web ZIP</a>
+          <a class="cta" href="index.html">Play Hosted v0.0.1</a>
+          <a class="cta legacy" href="downloads/JashuTombOfTheEclipse-web.zip" download>Legacy Dec 26 ZIP (26.2 MB)</a>
         </div>
       </article>
     </section>
 
     <section class="panel" aria-labelledby="install-heading">
-      <h2 id="install-heading">Installation &amp; Editable Controls</h2>
+      <h2 id="install-heading">Controls, Fullscreen &amp; The First Adventure</h2>
       <div class="two-col">
         <div>
-          <h3>Windows PC</h3>
-          <ol>
-            <li>Download the ZIP archive and extract all files into one folder.</li>
-            <li>Keep the executable and data files together in the same folder.</li>
-            <li>Double-click <code>JashuTombOfTheEclipse.exe</code> to start playing.</li>
-          </ol>
+          <h3>Fullscreen &amp; Performance</h3>
+          <ul>
+            <li><strong>Web Browser:</strong> Defaults to <strong>Medium</strong> graphics. Click the <strong>Fullscreen</strong> button during loading or gameplay; browsers require a tap or click to enter fullscreen.</li>
+            <li><strong>Windows PC:</strong> Launches in fullscreen by default on <strong>High</strong> graphics (under 2 GB RAM budget).</li>
+            <li><strong>Android:</strong> Launches in immersive mode with adaptive graphics fallback for lower-RAM devices.</li>
+          </ul>
         </div>
         <div>
-          <h3>Android &amp; Mobile Controls</h3>
-          <ol>
-            <li>Install the APK on an Android 9+ arm64 phone or tablet.</li>
-            <li>Open <strong>Settings</strong> or <strong>Pause</strong> and tap <strong>EDIT TOUCH HUD &amp; DPAD</strong>.</li>
-            <li>Drag buttons, adjust size and opacity, and tap <strong>SAVE LAYOUT</strong>.</li>
-          </ol>
+          <h3>Also Play: The First Adventure</h3>
+          <ul>
+            <li>Completing Season 1 unlocks a direct button pointing to <a href="../the-game/">Jashu Raj: The First Adventure</a>.</li>
+            <li>Open <strong>Settings</strong> or <strong>Pause</strong> and tap <strong>Edit Touch HUD &amp; DPAD</strong> on mobile to customize button positions and scale.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -499,32 +534,13 @@
       </div>
     </section>
 
-    <section class="panel" aria-labelledby="trouble-heading">
-      <h2 id="trouble-heading">FAQ</h2>
-      <details class="faq-item">
-        <summary>Can I play without downloading anything?</summary>
-        <p>Yes. Click <strong>Play Now</strong> on the Web Browser card to start playing immediately in your browser.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Can I customize the mobile controls?</summary>
-        <p>Yes. Open Settings or Pause and select <strong>Edit Touch HUD &amp; DPAD</strong> to move, resize, and adjust opacity for every button.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Can I play offline?</summary>
-        <p>Yes. Both the Windows PC ZIP and Android APK run offline once installed.</p>
-      </details>
-      <details class="faq-item">
-        <summary>How do I run the Web Offline ZIP?</summary>
-        <p>Extract the ZIP and serve it over a local web server before opening in your browser.</p>
-      </details>
-    </section>
-
     <div class="frieze" aria-hidden="true"></div>
     <footer class="page-foot">
-      <span>JASHU: Tomb of the Eclipse &middot; Season 1</span>
+      <span>JASHU: Tomb of the Eclipse &middot; Season 1 v0.0.1-preview (<code>e9ae46c</code>)</span>
       <span>
         <a href="./">Play in Browser</a> &middot;
-        <a href="../">All Jashu Raj Games</a> &middot;
+        <a href="../the-game/">Jashu Raj: The First Adventure</a> &middot;
+        <a href="../about/">Case 1 Info</a> &middot;
         <a href="https://jashwanth-raj.github.io/">Creator: Jashwanth Raj</a>
       </span>
     </footer>

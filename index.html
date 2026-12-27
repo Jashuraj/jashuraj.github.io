@@ -1,26 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-	<title>Jashu Raj Games | Play Jashu Raj (The Game) &amp; JASHU: Tomb of the Eclipse</title>
-	<meta name="description" content="Play Jashu Raj (The Game) and JASHU: Tomb of the Eclipse in your web browser, and find preview downloads for Windows and Android. Built in Godot 4.7 by Jashwanth Raj.">
+	<meta name="theme-color" content="#090705">
+	<title>JASHU: Tomb of the Eclipse | Jashu Raj Games</title>
+	<meta name="description" content="Play JASHU: Tomb of the Eclipse Season 1 free in your browser. Also visit Jashu Raj: The First Adventure.">
 	<meta name="author" content="Jashwanth Raj">
 	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-	<link rel="canonical" href="https://jashuraj.github.io/">
-	<link rel="icon" type="image/png" href="index.icon.png">
-	<link rel="alternate" type="text/plain" href="https://jashuraj.github.io/llms.txt" title="Game LLMs Knowledge File">
+	<link rel="canonical" href="https://jashuraj.github.io/tomb-of-the-eclipse/">
+	<link rel="icon" type="image/png" href="tomb-of-the-eclipse/index.icon.png">
+	<meta http-equiv="refresh" content="0; url=tomb-of-the-eclipse/">
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="Jashu Raj Games">
-	<meta property="og:title" content="Jashu Raj Games — Play Free Online">
-	<meta property="og:description" content="Pick your adventure: Jashu Raj (The Game) or JASHU: Tomb of the Eclipse. Play instantly in your browser.">
+	<meta property="og:title" content="JASHU: Tomb of the Eclipse — Play Online">
+	<meta property="og:description" content="Season 1: The Second Crown. Play directly in your browser or visit Jashu Raj: The First Adventure.">
 	<meta property="og:url" content="https://jashuraj.github.io/">
-	<meta property="og:image" content="https://jashuraj.github.io/index.png">
+	<meta property="og:image" content="https://jashuraj.github.io/tomb-of-the-eclipse/splash.webp">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:creator" content="@J45HUR4J">
-	<meta name="twitter:title" content="Jashu Raj Games — Play Free Online">
-	<meta name="twitter:description" content="Play Jashu Raj (The Game) and JASHU: Tomb of the Eclipse free in your browser.">
-	<meta name="twitter:image" content="https://jashuraj.github.io/index.png">
+	<script>
+		(function () {
+			var p = window.location.pathname || '/';
+			if (p.indexOf('/tomb-of-the-eclipse') === -1) {
+				window.location.replace('./tomb-of-the-eclipse/' + window.location.search + window.location.hash);
+			}
+		}());
+	</script>
 	<script type="application/ld+json">
 	{
 		"@context": "https://schema.org",
@@ -29,21 +35,8 @@
 				"@type": "WebSite",
 				"@id": "https://jashuraj.github.io/#website",
 				"name": "Jashu Raj Games",
-				"alternateName": ["Jashu Game", "Jashuraj Game", "Jashwanth Raj Games"],
 				"url": "https://jashuraj.github.io/",
-				"publisher": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"},
-				"inLanguage": "en-IN"
-			},
-			{
-				"@type": "VideoGame",
-				"@id": "https://jashuraj.github.io/the-game/#game",
-				"name": "JASHU RAJ (THE GAME)",
-				"url": "https://jashuraj.github.io/the-game/",
-				"genre": ["Action", "Platformer", "Superhero"],
-				"gamePlatform": ["Web Browser", "Android", "Windows"],
-				"image": "https://jashuraj.github.io/the-game/index.png",
-				"creator": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"},
-				"offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}
+				"publisher": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"}
 			},
 			{
 				"@type": "VideoGame",
@@ -52,334 +45,100 @@
 				"url": "https://jashuraj.github.io/tomb-of-the-eclipse/",
 				"genre": ["Action", "Adventure", "Horror"],
 				"gamePlatform": ["Web Browser", "Android", "Windows"],
-				"image": "https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg",
-				"creator": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"},
-				"offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}
+				"image": "https://jashuraj.github.io/tomb-of-the-eclipse/splash.webp",
+				"creator": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"}
+			},
+			{
+				"@type": "VideoGame",
+				"@id": "https://jashuraj.github.io/the-game/#game",
+				"name": "JASHU RAJ: THE FIRST ADVENTURE",
+				"url": "https://jashuraj.github.io/the-game/",
+				"genre": ["Action", "Platformer", "Superhero"],
+				"gamePlatform": ["Web Browser", "Android", "Windows"],
+				"creator": {"@id": "https://jashwanth-raj.github.io/#jashwanth-raj"}
 			},
 			{
 				"@type": "Person",
 				"@id": "https://jashwanth-raj.github.io/#jashwanth-raj",
 				"name": "Jashwanth Raj",
-				"alternateName": ["Jashu Raj", "Jraj"],
-				"url": "https://jashwanth-raj.github.io/",
-				"sameAs": [
-					"https://jashwanth-raj.github.io/",
-					"https://aadyan.pages.dev/",
-					"https://github.com/Jashuraj"
-				]
+				"url": "https://jashwanth-raj.github.io/"
 			}
 		]
 	}
 	</script>
 	<style>
-		:root {
-			--bg: #07090e;
-			--card: rgba(12, 16, 24, 0.94);
-			--gold: #c8a45d;
-			--gold-hi: #f0d285;
-			--cyan: #4ad8ef;
-			--ivory: #fff8eb;
-			--muted: #b7b0a3;
-			--border: rgba(200, 164, 93, 0.36);
-		}
 		* { box-sizing: border-box; margin: 0; padding: 0; }
-		html, body {
-			min-height: 100%;
-			background:
-				radial-gradient(ellipse 900px 520px at 18% 12%, rgba(74, 216, 239, 0.12), transparent 65%),
-				radial-gradient(ellipse 900px 520px at 82% 88%, rgba(200, 164, 93, 0.14), transparent 65%),
-				var(--bg);
-			color: var(--ivory);
-			font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-			line-height: 1.5;
-		}
-		.wrap {
-			max-width: 1120px;
-			margin: 0 auto;
-			min-height: 100vh;
-			padding: 40px 20px 28px;
-			display: flex;
-			flex-direction: column;
-			justify-content: center;
-			gap: 28px;
-		}
-		header {
-			text-align: center;
-		}
-		.eyebrow {
-			font-size: 12px;
-			letter-spacing: 0.28em;
-			text-transform: uppercase;
-			color: var(--gold);
-			margin-bottom: 10px;
-		}
-		h1 {
-			font-family: Georgia, "Times New Roman", serif;
-			font-size: clamp(28px, 4.8vw, 48px);
-			font-weight: 700;
-			letter-spacing: 0.08em;
-			color: var(--ivory);
-			text-shadow: 0 4px 24px rgba(0, 0, 0, 0.7);
-		}
-		.sub {
-			margin-top: 8px;
-			font-size: 15px;
-			color: var(--muted);
-		}
-		.grid {
+		body {
+			min-height: 100dvh;
 			display: grid;
-			grid-template-columns: repeat(2, minmax(0, 1fr));
-			gap: 24px;
+			place-items: center;
+			padding: 20px;
+			color: #f6e7c2;
+			background:
+				radial-gradient(ellipse 68% 54% at 50% 35%, rgba(212, 160, 58, 0.22), rgba(20, 13, 8, 0.94) 65%, #090705 100%);
+			font-family: Georgia, "Palatino Linotype", serif;
 		}
 		.card {
-			position: relative;
-			display: flex;
-			flex-direction: column;
-			background: var(--card);
-			border: 1px solid var(--border);
-			border-radius: 10px;
-			overflow: hidden;
-			text-decoration: none;
-			color: inherit;
-			box-shadow: 0 18px 46px rgba(0, 0, 0, 0.55);
-			transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-		}
-		.card:hover, .card:focus-visible {
-			transform: translateY(-6px);
-			border-color: var(--gold-hi);
-			box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 24px rgba(200, 164, 93, 0.22);
-			outline: none;
-		}
-		.card.hero:hover, .card.hero:focus-visible {
-			border-color: var(--cyan);
-			box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 24px rgba(74, 216, 239, 0.22);
-		}
-		.art {
-			position: relative;
-			width: 100%;
-			aspect-ratio: 16 / 9;
-			background: #0b0e14;
-			overflow: hidden;
-		}
-		.art img {
-			width: 100%;
-			height: 100%;
-			object-fit: cover;
-			display: block;
-			transition: transform 0.4s ease;
-		}
-		.card:hover .art img { transform: scale(1.05); }
-		.art::after {
-			content: "";
-			position: absolute;
-			inset: 0;
-			background: linear-gradient(to top, rgba(12, 16, 24, 0.96) 0%, rgba(12, 16, 24, 0.08) 55%);
-		}
-		.badge {
-			position: absolute;
-			top: 12px;
-			left: 12px;
-			z-index: 2;
-			padding: 4px 10px;
-			border-radius: 999px;
-			font-size: 11px;
-			font-weight: 700;
-			letter-spacing: 0.14em;
-			text-transform: uppercase;
-			background: rgba(7, 9, 14, 0.85);
-			border: 1px solid rgba(200, 164, 93, 0.65);
-			color: var(--gold-hi);
-		}
-		.card.hero .badge {
-			border-color: rgba(74, 216, 239, 0.72);
-			color: var(--cyan);
-		}
-		.body {
-			padding: 20px 22px 22px;
-			display: flex;
-			flex-direction: column;
-			gap: 10px;
-			flex: 1;
-		}
-		.body h2 {
-			font-family: Georgia, "Times New Roman", serif;
-			font-size: 22px;
-			letter-spacing: 0.05em;
-			color: var(--ivory);
-		}
-		.body p {
-			font-size: 14px;
-			color: var(--muted);
-			flex: 1;
-		}
-		.actions {
-			margin-top: 8px;
-			display: flex;
-			align-items: center;
-			justify-content: space-between;
-			gap: 12px;
-		}
-		.play-btn {
-			display: inline-flex;
-			align-items: center;
-			gap: 8px;
-			padding: 10px 18px;
-			border-radius: 4px;
-			font-size: 13px;
-			font-weight: 700;
-			letter-spacing: 0.14em;
-			text-transform: uppercase;
-			background: linear-gradient(135deg, #c8a45d, #a57d34);
-			color: #0b0e14;
-		}
-		.card.hero .play-btn {
-			background: linear-gradient(135deg, #4ad8ef, #1d9cb8);
-			color: #061018;
-		}
-		.meta {
-			font-size: 12px;
-			color: #9e9688;
-		}
-		footer {
-			text-align: center;
-			font-size: 13px;
-			color: #8f887b;
-			display: flex;
-			flex-wrap: wrap;
-			justify-content: center;
-			gap: 16px;
-		}
-		footer a {
-			color: var(--gold);
-			text-decoration: none;
-		}
-		footer a:hover { color: var(--gold-hi); text-decoration: underline; }
-		.dl-strip {
-			background: linear-gradient(180deg, rgba(22, 16, 10, 0.94), rgba(11, 8, 5, 0.96));
-			border: 1px solid rgba(212, 169, 77, 0.50);
+			width: min(560px, 100%);
+			background: linear-gradient(180deg, rgba(24, 18, 12, 0.96), rgba(11, 8, 5, 0.98));
+			border: 1.5px solid #d4a94d;
 			border-top: 2px solid #fad670;
-			border-radius: 10px;
-			padding: 18px 22px;
-			display: flex;
-			flex-wrap: wrap;
-			align-items: center;
-			justify-content: space-between;
+			border-radius: 12px;
+			padding: 28px 24px;
+			text-align: center;
+			box-shadow: 0 22px 54px rgba(0, 0, 0, 0.72);
+			display: grid;
 			gap: 14px;
-			box-shadow: 0 14px 36px rgba(0, 0, 0, 0.52);
 		}
-		.dl-strip-head h2 {
-			font-family: Georgia, "Times New Roman", serif;
-			font-size: 18px;
-			letter-spacing: 0.05em;
-			color: var(--gold-hi);
+		.eyebrow {
+			font-size: 11px;
+			letter-spacing: 0.24em;
+			text-transform: uppercase;
+			color: #fad670;
 		}
-		.dl-strip-head p {
-			font-size: 13px;
-			color: var(--muted);
-			margin-top: 2px;
-		}
-		.dl-links {
-			display: flex;
-			flex-wrap: wrap;
-			gap: 8px;
-		}
-		.dl-pill {
+		h1 { font-size: clamp(22px, 4.4vw, 32px); letter-spacing: 0.06em; color: #fff5da; }
+		p { font-size: 14px; color: #cfc3ad; line-height: 1.5; }
+		.btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 4px; }
+		a.btn {
 			display: inline-flex;
 			align-items: center;
-			min-height: 38px;
-			padding: 0 14px;
+			justify-content: center;
+			min-height: 44px;
+			padding: 0 18px;
 			border-radius: 6px;
-			font-size: 12px;
+			text-decoration: none;
+			font-family: "Segoe UI", system-ui, sans-serif;
+			font-size: 13px;
 			font-weight: 700;
 			letter-spacing: 0.08em;
 			text-transform: uppercase;
-			text-decoration: none;
-			color: var(--gold-hi);
-			background: rgba(200, 164, 93, 0.14);
-			border: 1px solid rgba(200, 164, 93, 0.55);
-			transition: background-color 0.18s ease, border-color 0.18s ease;
+			border: 1px solid rgba(212, 169, 77, 0.65);
+			color: #fad670;
+			background: rgba(212, 169, 77, 0.14);
 		}
-		.dl-pill:hover, .dl-pill:focus-visible {
-			background: rgba(200, 164, 93, 0.28);
-			border-color: var(--gold-hi);
-			outline: none;
+		a.btn.primary {
+			background: linear-gradient(135deg, #d8b25d, #a5792b);
+			border-color: #fad670;
+			color: #090705;
 		}
-		.dl-pill.primary {
-			background: linear-gradient(135deg, #c8a45d, #a57d34);
-			color: #0b0e14;
-			border-color: #f0d285;
-		}
-		.dl-pill.primary:hover, .dl-pill.primary:focus-visible {
-			background: linear-gradient(135deg, #e0bd72, #be923f);
-		}
-		@media (max-width: 820px) {
-			.wrap { padding: 24px 14px 20px; justify-content: flex-start; }
-			.grid { grid-template-columns: 1fr; gap: 18px; }
-			.body h2 { font-size: 20px; }
+		a.btn.first {
+			border-color: rgba(74, 216, 239, 0.65);
+			color: #6ce3f5;
+			background: rgba(74, 216, 239, 0.12);
 		}
 	</style>
 </head>
 <body>
-	<main class="wrap">
-		<header>
-			<div class="eyebrow">Official Browser Arcade</div>
-			<h1>JASHU RAJ GAMES</h1>
-			<p class="sub">Select a game to play instantly in your web browser.</p>
-		</header>
-
-		<section class="grid" aria-label="Available Games">
-			<a class="card hero" href="the-game/">
-				<div class="art">
-					<span class="badge">Superhero Action</span>
-					<img src="the-game/index.png" alt="Jashu Raj The Game cover artwork" width="800" height="450">
-				</div>
-				<div class="body">
-					<h2>JASHU RAJ (THE GAME)</h2>
-					<p>Case 1 &amp; Chapter 2: Project Nightfall. Swing across a rainy Devanagari skyline with parry combat, gadgets, and bosses.</p>
-					<div class="actions">
-						<span class="play-btn">Play Now &#9654;</span>
-						<span class="meta">Godot 4.7 &middot; Web &middot; APK 43.7 MB &middot; Win64</span>
-					</div>
-				</div>
-			</a>
-
-			<a class="card" href="tomb-of-the-eclipse/">
-				<div class="art">
-					<span class="badge">Action Horror</span>
-					<img src="tomb-of-the-eclipse/splash.webp" alt="Jashu Tomb of the Eclipse cover artwork" width="1280" height="720">
-				</div>
-				<div class="body">
-					<h2>JASHU: TOMB OF THE ECLIPSE</h2>
-					<p>Season 1: The Second Crown. Forty-seven days to break the curse across ancient Egyptian piers, museums, and cursed tombs.</p>
-					<div class="actions">
-						<span class="play-btn">Play Now &#9654;</span>
-						<span class="meta">Godot 4.7 &middot; Web &middot; APK 43.7 MB &middot; Win64</span>
-					</div>
-				</div>
-			</a>
-		</section>
-
-		<section class="dl-strip" aria-labelledby="tomb-dl-heading">
-			<div class="dl-strip-head">
-				<h2 id="tomb-dl-heading">JASHU: TOMB OF THE ECLIPSE &mdash; Downloads</h2>
-				<p>Season 1: The Second Crown &middot; Play the browser preview or inspect platform packages and checksums.</p>
-			</div>
-			<div class="dl-links">
-				<a class="dl-pill primary" href="tomb-of-the-eclipse/">Play in Browser</a>
-				<a class="dl-pill" href="tomb-of-the-eclipse/downloads.html#windows">Windows x64</a>
-				<a class="dl-pill" href="tomb-of-the-eclipse/downloads.html#android">Android APK</a>
-				<a class="dl-pill" href="tomb-of-the-eclipse/downloads.html#web-zip">Web ZIP</a>
-				<a class="dl-pill" href="tomb-of-the-eclipse/downloads.html">All Download Details</a>
-			</div>
-		</section>
-
-		<footer>
-			<a href="about/">Case 1 Controls &amp; Info</a>
-			<a href="tomb-of-the-eclipse/downloads.html">Tomb of the Eclipse: APK &amp; EXE Downloads</a>
-			<a href="https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0">Case 1 Releases</a>
-			<a href="https://jashwanth-raj.github.io/">Creator: Jashwanth Raj</a>
-			<a href="https://aadyan.pages.dev/">Aadyan</a>
-		</footer>
+	<main class="card">
+		<div class="eyebrow">Opening Season 1</div>
+		<h1>JASHU: Tomb of the Eclipse</h1>
+		<p>Redirecting to the browser edition. Use the links below if you are not redirected automatically.</p>
+		<div class="btns">
+			<a class="btn primary" href="tomb-of-the-eclipse/">Play Tomb of the Eclipse</a>
+			<a class="btn" href="tomb-of-the-eclipse/downloads.html">Downloads &amp; Checksums</a>
+			<a class="btn first" href="the-game/">Jashu Raj: The First Adventure</a>
+			<a class="btn" href="about/">Case 1 Info</a>
+		</div>
 	</main>
 </body>
 </html>
