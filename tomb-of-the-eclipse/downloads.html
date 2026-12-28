@@ -396,7 +396,7 @@
     </header>
 
     <div class="status-banner" role="note">
-      <strong>Pre-Release Live:</strong> <strong>v0.0.1 Preview</strong> is live for Browser, Windows x64, and Web Offline ZIP via <a href="https://github.com/Jashuraj/jashuraj.github.io/releases/tag/tomb-v0.0.1-preview">GitHub Release <code>tomb-v0.0.1-preview</code></a> (<a href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/SHA256SUMS.txt">SHA256SUMS.txt</a> &middot; <a href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/release-manifest.json">release-manifest.json</a>). Android v0.0.1 is awaiting a release signing key. Earlier Dec 26, 2026 files remain clearly labeled as legacy previews. Completing Season 1 points players to <a href="../the-game/">Jashu Raj: The First Adventure</a>.
+      <strong>Pre-Release Live:</strong> <strong>v0.0.1 Preview</strong> is live for Browser, Windows x64, Web Offline ZIP, and a <strong>temporary debug-signed Android preview APK</strong> via <a href="https://github.com/Jashuraj/jashuraj.github.io/releases/tag/tomb-v0.0.1-preview">GitHub Release <code>tomb-v0.0.1-preview</code></a> (<a href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/SHA256SUMS.txt">SHA256SUMS.txt</a> &middot; <a href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/release-manifest.json">release-manifest.json</a>). Replace the debug APK once the production-signed APK is uploaded. Earlier Dec 26, 2026 files remain clearly labeled as legacy previews. Completing Season 1 points players to <a href="../the-game/">Jashu Raj: The First Adventure</a>.
     </div>
 
     <div class="crest-divider" aria-hidden="true">
@@ -454,22 +454,23 @@
       <article class="card" id="android">
         <header>
           <h2>Android APK</h2>
-          <span class="badge pending">Signing Pending</span>
+          <span class="badge pending">Temp Debug Preview</span>
         </header>
         <div>
-          <p>v0.0.1 arm64 APK is not available yet. A production release signing keystore is required before publishing a signed Android build.</p>
+          <p>Temporary debug-signed v0.0.1 preview APK (Godot debug key) for sideload testing today. Not production-signed and not tested on a physical device here. Uninstall before installing the final signed APK.</p>
           <ul class="meta-list">
-            <li><strong>Target:</strong> Android 9+ (arm64-v8a)</li>
-            <li><strong>Status:</strong> Not released (keystore required)</li>
+            <li><strong>v0.0.1 Debug APK:</strong> 116.2 MiB (121,883,752 B)</li>
+            <li><strong>Target:</strong> Android 9+ (arm64-v8a, targetSdk 36)</li>
+            <li><strong>Signature:</strong> Debug key (temp; signed build pending)</li>
             <li><strong>Controls:</strong> Editable Touch HUD &amp; DPAD</li>
           </ul>
           <details class="chk">
-            <summary>Legacy Dec 26 APK SHA-256</summary>
-            <span class="hash">fa3fc2ebf97760a401b920cc2ad5948fcb23a6673ab392a01a4c70ca5ee1f037</span>
+            <summary>Verify v0.0.1 Debug APK SHA-256</summary>
+            <span class="hash">0FB5CACFE9B7B92FF572AB55998696834A510F4418D10FD3648C19F30CFB5341</span>
           </details>
         </div>
         <div class="cta-stack">
-          <span class="cta-disabled">v0.0.1 Not Released Yet</span>
+          <a class="cta" href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/JashuTombOfTheEclipse-v0.0.1-debug-preview-arm64.apk" rel="noopener">Download Temp Debug APK</a>
           <a class="cta legacy" href="downloads/JashuTombOfTheEclipse.apk" download>Legacy Dec 26 Preview (43.7 MB)</a>
         </div>
       </article>
@@ -505,7 +506,7 @@
           <ul>
             <li><strong>Web Browser:</strong> Defaults to <strong>Medium</strong> graphics. Click the <strong>Fullscreen</strong> button during loading or gameplay; browsers require a tap or click to enter fullscreen.</li>
             <li><strong>Windows PC:</strong> Launches in fullscreen by default on <strong>High</strong> graphics. Measured 522.4 MB peak working set at startup on Dell Latitude 5490; full-campaign memory varies by hardware.</li>
-            <li><strong>Android:</strong> Not released for v0.0.1 yet. Release signing and real-device testing are pending.</li>
+            <li><strong>Android:</strong> Temporary debug-signed v0.0.1 preview APK is available for sideload testing. Signed release APK and physical device testing remain pending.</li>
           </ul>
         </div>
         <div>
