@@ -1,20 +1,24 @@
-# JASHU RAJ (THE GAME) CASE 1 — Jashu Game & Jashwanth Raj Game
+# Jashu Game & Jashwanth Game — JASHU: Tomb of the Eclipse
 
-> Official web game and download portal for **JASHU RAJ (THE GAME) CASE 1** (commonly searched as **jashu game**, **jashuraj game**, **jashwanth game**, and **jashwanth raj game**). Created by **Jashwanth Raj** (`https://jashwanth-raj.github.io/`), Technical Support L1 at Lenovo Bengaluru and founder of **Aadyan** (`https://aadyan.pages.dev/`).
+> Official download hub and browser game portal for **JASHU: Tomb of the Eclipse** and **Jashu Raj: The First Adventure** (commonly searched as **jashu game**, **jashwanth game**, **jashu raj game**, **jashuraj game**, and **jashwanth raj game**). Created by **Jashwanth Raj** (`https://jashwanth-raj.github.io/`), founder of **Aadyan** (`https://aadyan.pages.dev/`).
 
-## Quick Links
-- **Play Web Version (Desktop Auto-Fullscreen & Mobile Landscape)**: https://jashuraj.github.io/
-- **Game Overview, Controls & FAQ**: https://jashuraj.github.io/about/
-- **Android APK, Windows EXE & Java JAR Downloads (v1.0.0)**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0
-- **Creator Official Website (Rank #1 Identity Hub)**: https://jashwanth-raj.github.io/
-- **Creator Flagship SaaS Platform (Aadyan)**: https://aadyan.pages.dev/
+## Primary Official Links
+- **Official Downloads Page (Windows x64, Android APK, Web Offline ZIP)**: https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html
+- **Play JASHU: Tomb of the Eclipse Online (Season 1)**: https://jashuraj.github.io/tomb-of-the-eclipse/
+- **GitHub Pre-Release (`tomb-v0.0.1-preview`)**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/tomb-v0.0.1-preview
+- **Play Jashu Raj: The First Adventure (Case 1)**: https://jashuraj.github.io/the-game/
+- **Case 1 Overview, Controls & FAQ**: https://jashuraj.github.io/about/
+- **Creator Official Website**: https://jashwanth-raj.github.io/
 - **Creator GitHub**: https://github.com/Jashuraj
-- **Creator Portrait**: https://jashwanth-raj.github.io/jashwanth-raj-avatar.jpg
 
-## Game Summary
-- **Title**: JASHU RAJ (THE GAME) CASE 1
-- **Alternate Names**: Jashu Game, Jashuraj Game, Jashwanth Game, Jashwanth Raj Game, Jashu Raj Case 1 - Devanagari
-- **Engine**: Godot Engine 4.7
-- **Genre**: 7-Chapter 2.5D Superhero Action Platformer
-- **Setting**: Rainy 3D Devanagari cyberpunk skyline
-- **Key Features**: Web-swinging traversal, Spider-Sense parry/dodge combat, wall-climb and rooftop chase sequences, metro train encounter, desktop auto-fullscreen launch, portrait-to-landscape mobile controller gate.
+## Game Summary — JASHU: Tomb of the Eclipse
+- **Official Download URL**: https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html
+- **Alternate Names**: Jashu Game, Jashwanth Game, Jashu Raj Game, Jashuraj Game, Jashwanth Raj Game, The Second Crown — Season 1
+- **Engine**: Godot Engine 4.7.2 (`gl_compatibility`)
+- **Genre**: 2.5D Action-Adventure / Action-Horror Treasure Hunt
+- **Platforms**: Web Browser, Windows x64 (`v0.0.1-preview`), Android arm64 (temporary debug-signed `v0.0.1` preview)
+
+## Earlier Game — JASHU RAJ (THE GAME) CASE 1
+- **Play URL**: https://jashuraj.github.io/the-game/
+- **Releases (v1.0.0)**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0
+- **Genre**: 7-Chapter 2.5D Superhero Action Platformer set in a rainy Devanagari skyline

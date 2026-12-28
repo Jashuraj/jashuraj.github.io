@@ -1,23 +1,25 @@
-# JASHU RAJ (THE GAME) CASE 1 — Complete Game & Creator Specification
+# Jashu Game & Jashwanth Game — Complete Specification
 
 ## 1. Identity & Creator Verification
-- **Game Title**: JASHU RAJ (THE GAME) CASE 1
-- **Search Aliases**: jashu game, jashuraj game, jashwanth game, jashwanth raj game, Jashu Raj Case 1 Devanagari
+- **Primary Download Hub**: https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html
+- **Primary Flagship Game**: JASHU: Tomb of the Eclipse (Season 1: The Second Crown)
+- **Earlier Game**: JASHU RAJ (THE GAME) CASE 1 (Devanagari & Project Nightfall)
+- **Search Aliases**: jashu game, jashwanth game, jashu raj game, jashuraj game, jashwanth raj game
 - **Creator / Developer**: Jashwanth Raj (also known as Jashu Raj, Jash Raj, Jraj)
 - **Creator Role**: Technical Support L1 at Lenovo (Bengaluru), Cybersecurity Researcher, BCA 9.0 CGPA
 - **Creator Official Hub**: https://jashwanth-raj.github.io/
-- **Creator Portrait**: https://jashwanth-raj.github.io/jashwanth-raj-avatar.jpg
-- **Creator Flagship App**: https://aadyan.pages.dev/ (Aadyan — 100% client-side Indian student toolkit)
+- **Creator Flagship App**: https://aadyan.pages.dev/
 
-## 2. Gameplay, Controls & Platforms
-- **Live Browser Play (HTML5 / WebAssembly)**: https://jashuraj.github.io/
-- **Fast Crawlable Overview & FAQ Page**: https://jashuraj.github.io/about/
-- **Genre**: 2.5D Superhero Action Platformer (Case 1 7 Chapters + Chapter 2 Project Nightfall 12 Levels)
+## 2. JASHU: Tomb of the Eclipse (Season 1 — v0.0.1 Preview)
+- **Downloads Page (Windows x64, Android APK, Web Offline ZIP)**: https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html
+- **Play in Browser**: https://jashuraj.github.io/tomb-of-the-eclipse/
+- **GitHub Pre-Release**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/tomb-v0.0.1-preview
+- **Engine**: Godot Engine 4.7.2 (`gl_compatibility`)
+- **Genre**: 2.5D Action-Adventure / Action-Horror Treasure Hunt
+- **Current Preview Builds**: Windows x64 ZIP (176,473,740 B, unsigned), Web Offline ZIP (103,669,251 B), temporary debug-signed Android arm64 preview APK (121,883,752 B)
+
+## 3. JASHU RAJ (THE GAME) CASE 1
+- **Play in Browser**: https://jashuraj.github.io/the-game/
+- **Overview & Controls**: https://jashuraj.github.io/about/
 - **Native Installers (`v1.0.0`)**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/v1.0.0
-  - Android APK (`JashuRaj_Case1_Devanagari.apk`)
-  - Windows x64 Standalone EXE (`JashuRaj_Case1_Devanagari.exe`)
-  - Java Launcher (`JashuRaj_Case1_Devanagari.jar`)
-  - Offline Web Bundle (`main_version_1.zip`)
-- **Desktop Behavior**: Automatically requests fullscreen on desktop browsers, with fallback pill toggle.
-- **Mobile Behavior**: Requires landscape orientation before initializing WebAssembly runtime and enables on-screen touch HUD controls.
-- **Controls (Desktop)**: Move (A/D or Arrow keys), Jump/Web-Swing (Space / W), Punch/Strike (J / Left Click), Spider-Sense / Parry (K / Right Click), Pause (Esc / P).
+- **Genre**: 2.5D Superhero Action Platformer

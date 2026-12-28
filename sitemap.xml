@@ -2,19 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://jashuraj.github.io/</loc>
+    <loc>https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://jashuraj.github.io/the-game/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
-      <image:loc>https://jashuraj.github.io/the-game/index.png</image:loc>
-      <image:title>JASHU RAJ (THE GAME)</image:title>
+      <image:loc>https://jashuraj.github.io/tomb-of-the-eclipse/splash.webp</image:loc>
+      <image:title>Jashu Game and Jashwanth Game — Tomb of the Eclipse Downloads</image:title>
     </image:image>
   </url>
   <url>
@@ -23,30 +17,36 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg</image:loc>
+      <image:loc>https://jashuraj.github.io/tomb-of-the-eclipse/splash.webp</image:loc>
       <image:title>JASHU: TOMB OF THE ECLIPSE</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://jashuraj.github.io/tomb-of-the-eclipse/downloads.html</loc>
+    <loc>https://jashuraj.github.io/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jashuraj.github.io/the-game/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
     <image:image>
-      <image:loc>https://jashuraj.github.io/tomb-of-the-eclipse/cover.jpg</image:loc>
-      <image:title>JASHU: Tomb of the Eclipse Downloads</image:title>
+      <image:loc>https://jashuraj.github.io/the-game/index.png</image:loc>
+      <image:title>JASHU RAJ (THE GAME)</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://jashuraj.github.io/about/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://jashuraj.github.io/llms.txt</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.80</priority>
   </url>
 </urlset>
