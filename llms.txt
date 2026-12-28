@@ -16,7 +16,7 @@
 - **Alternate Names**: Jashu Game, Jashwanth Game, Jashu Raj Game, Jashuraj Game, Jashwanth Raj Game, The Second Crown — Season 1
 - **Engine**: Godot Engine 4.7.2 (`gl_compatibility`)
 - **Genre**: 2.5D Action-Adventure / Action-Horror Treasure Hunt
-- **Platforms**: Web Browser, Windows x64 (`v0.0.1-preview`), Android arm64 (temporary debug-signed `v0.0.1` preview)
+- **Platforms**: Web Browser, Windows x64 (`v0.0.1-preview`), Android arm64 (signed `v0.0.1-preview` APK)
 
 ## Earlier Game — JASHU RAJ (THE GAME) CASE 1
 - **Play URL**: https://jashuraj.github.io/the-game/

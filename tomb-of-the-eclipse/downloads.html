@@ -87,7 +87,7 @@
             "name": "Is an Android APK available for JASHU: Tomb of the Eclipse?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. A temporary debug-signed v0.0.1 preview APK for arm64 Android 9+ devices is available on the downloads page for testing until the production-signed APK is uploaded."
+              "text": "Yes. The signed v0.0.1 arm64 preview APK (RSA-4096, v2/v3 verified) for Android 9+ devices is available directly on the downloads page. Uninstall any earlier debug preview APK before installing."
             }
           },
           {
@@ -454,7 +454,7 @@
     </header>
 
     <div class="status-banner" role="note">
-      <strong>Pre-Release Live:</strong> <strong>v0.0.1 Preview</strong> is live for Browser, Windows x64, Web Offline ZIP, and a <strong>temporary debug-signed Android preview APK</strong> via <a href="https://github.com/Jashuraj/jashuraj.github.io/releases/tag/tomb-v0.0.1-preview">GitHub Release <code>tomb-v0.0.1-preview</code></a> (<a href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/SHA256SUMS.txt">SHA256SUMS.txt</a> &middot; <a href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/release-manifest.json">release-manifest.json</a>). Replace the debug APK once the production-signed APK is uploaded. Earlier Dec 26, 2026 files remain clearly labeled as legacy previews. Completing Season 1 points players to <a href="../the-game/">Jashu Raj: The First Adventure</a>.
+      <strong>Pre-Release Live:</strong> <strong>v0.0.1 Preview</strong> is live for Browser, Windows x64, Web Offline ZIP, and <strong>signed Android arm64 APK</strong> via <a href="https://github.com/Jashuraj/jashuraj.github.io/releases/tag/tomb-v0.0.1-preview">GitHub Release <code>tomb-v0.0.1-preview</code></a> (<a href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/SHA256SUMS.txt">SHA256SUMS.txt</a> &middot; <a href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/release-manifest.json">release-manifest.json</a>). Earlier Dec 26, 2026 files remain clearly labeled as legacy previews. Completing Season 1 points players to <a href="../the-game/">Jashu Raj: The First Adventure</a>.
     </div>
 
     <div class="crest-divider" aria-hidden="true">
@@ -512,23 +512,24 @@
       <article class="card" id="android">
         <header>
           <h2>Android APK</h2>
-          <span class="badge pending">Temp Debug Preview</span>
+          <span class="badge">LIVE v0.0.1</span>
         </header>
         <div>
-          <p>Temporary debug-signed v0.0.1 preview APK (Godot debug key) for sideload testing today. Not production-signed and not tested on a physical device here. Uninstall before installing the final signed APK.</p>
+          <p>Signed v0.0.1 arm64 preview APK (RSA-4096 release key, v2 &amp; v3 verified). Uninstall any earlier debug preview APK before installing. Physical device QA remains pending.</p>
           <ul class="meta-list">
-            <li><strong>v0.0.1 Debug APK:</strong> 116.2 MiB (121,883,752 B)</li>
+            <li><strong>v0.0.1 Signed APK:</strong> 114.5 MiB (120,076,937 B)</li>
             <li><strong>Target:</strong> Android 9+ (arm64-v8a, targetSdk 36)</li>
-            <li><strong>Signature:</strong> Debug key (temp; signed build pending)</li>
+            <li><strong>Signer:</strong> Jashu Raj Studios (RSA-4096, v2/v3)</li>
             <li><strong>Controls:</strong> Editable Touch HUD &amp; DPAD</li>
           </ul>
           <details class="chk">
-            <summary>Verify v0.0.1 Debug APK SHA-256</summary>
-            <span class="hash">0FB5CACFE9B7B92FF572AB55998696834A510F4418D10FD3648C19F30CFB5341</span>
+            <summary>Verify v0.0.1 Signed APK SHA-256</summary>
+            <span class="hash">D440C33D986D62B3C5EDB084CFD222523AC4CEF77D2D985C5D7F0229DDCD27F8</span>
+            <span class="hash">Cert SHA-256: 78441dab74162cf0fe4a86c2be03e8b5de316e3d002eec02f9203e04139cb973</span>
           </details>
         </div>
         <div class="cta-stack">
-          <a class="cta" href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/JashuTombOfTheEclipse-v0.0.1-debug-preview-arm64.apk" rel="noopener">Download Temp Debug APK</a>
+          <a class="cta" href="https://github.com/Jashuraj/jashuraj.github.io/releases/download/tomb-v0.0.1-preview/JashuTombOfTheEclipse-v0.0.1-arm64.apk" rel="noopener">Download Signed Android APK</a>
           <a class="cta legacy" href="downloads/JashuTombOfTheEclipse.apk" download>Legacy Dec 26 Preview (43.7 MB)</a>
         </div>
       </article>
@@ -564,7 +565,7 @@
           <ul>
             <li><strong>Web Browser:</strong> Defaults to <strong>Medium</strong> graphics. Click the <strong>Fullscreen</strong> button during loading or gameplay; browsers require a tap or click to enter fullscreen.</li>
             <li><strong>Windows PC:</strong> Launches in fullscreen by default on <strong>High</strong> graphics. Measured 522.4 MB peak working set at startup on Dell Latitude 5490; full-campaign memory varies by hardware.</li>
-            <li><strong>Android:</strong> Temporary debug-signed v0.0.1 preview APK is available for sideload testing. Signed release APK and physical device testing remain pending.</li>
+            <li><strong>Android:</strong> Signed v0.0.1 arm64 preview APK is live with immersive mode and editable Touch HUD &amp; DPAD. Physical device QA remains pending.</li>
           </ul>
         </div>
         <div>
@@ -605,7 +606,7 @@
       </details>
       <details class="faq-item">
         <summary>Is an Android APK available for JASHU: Tomb of the Eclipse?</summary>
-        <p>Yes. A temporary debug-signed v0.0.1 preview APK for arm64 Android 9+ devices is available above for testing until the production-signed APK is uploaded.</p>
+        <p>Yes. The signed v0.0.1 arm64 preview APK for Android 9+ devices is available above. Uninstall any earlier debug preview APK before installing.</p>
       </details>
       <details class="faq-item">
         <summary>Who created Jashu Game and Jashwanth Game?</summary>

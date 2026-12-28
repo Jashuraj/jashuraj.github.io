@@ -16,7 +16,7 @@
 - **GitHub Pre-Release**: https://github.com/Jashuraj/jashuraj.github.io/releases/tag/tomb-v0.0.1-preview
 - **Engine**: Godot Engine 4.7.2 (`gl_compatibility`)
 - **Genre**: 2.5D Action-Adventure / Action-Horror Treasure Hunt
-- **Current Preview Builds**: Windows x64 ZIP (176,473,740 B, unsigned), Web Offline ZIP (103,669,251 B), temporary debug-signed Android arm64 preview APK (121,883,752 B)
+- **Current Preview Builds**: Windows x64 ZIP (176,473,740 B, unsigned), Web Offline ZIP (103,669,251 B), signed Android arm64 APK (120,076,937 B, RSA-4096 v2/v3 verified)
 
 ## 3. JASHU RAJ (THE GAME) CASE 1
 - **Play in Browser**: https://jashuraj.github.io/the-game/
